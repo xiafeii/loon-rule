@@ -47,3 +47,25 @@
 - `可莉规则/` 15 条（源：IamNewHands/loon-rules 镜像）
 - `可莉脚本/` 26 份（可莉脚本源：Tempoit/loon-kelee-archive；Sub-Store/Script-Hub/Cloudflare 脚本为原作者仓库）
 - 已装清单见 `Loon/清单.md`
+
+## 事先声明
+
+本仓库事先声明：**没有卖插件，没有商业用途，纯个人自用备份。**所有克隆、引用的插件与规则，版权均归原作者所有，本人仅做存档以防原链接失效；如有原作者不同意或要求删除，立即配合删除。
+
+### 原作者名单（克隆/引用来源）
+
+- 可莉 iKeLee（插件中心 hub.kelee.one、rule.kelee.one）：20 个插件、15 条规则及相关脚本；镜像来源 deanxizian/loon_to_surge、IamNewHands/loon-rules、Tempoit/loon-kelee-archive
+- 薯条 VirgilClyne（iRingo 天气、DualSubs、GetSomeFries ASN 规则、Cloudflare 1.1.1.1 脚本）
+- SirilLM（Siri.LLM 大模型插件）
+- LinkPass888 / Reukix（Spotify 模块，MIT）
+- Hey-sayiwanna（Apple News 双语模块）
+- MaYIHEI（中国联通/中国移动签到）
+- Tartarus2014（skip-proxy）
+- chavyleung（BoxJs）
+- IU19930516YPF / Maasea（YouTube 去广告）
+- DualSubs 项目组（YouTube 双语字幕）
+- Sub-Store 项目组（sub-store-org）
+- Script-Hub 项目组（Script-Hub-Org）
+- blackmatrix7（Twitter 分流规则）
+- kokoryh（Bilibili 相关脚本，见可莉插件引用）
+- 本人整理：MercedesBenz.lsr、AppleIntelligence.lsr、Spotify/AppleNews 的 Loon 转换版
