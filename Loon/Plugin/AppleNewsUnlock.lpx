@@ -1,0 +1,9 @@
+#!name=Apple News 地区解锁（自制）
+#!desc=把苹果基于网络的地区检测结果改成 US，配合 iRingo News 插件 + 系统地区改美国 + 飞行模式冷启动地图使用。iRingo 官方定位插件地址已失效，此为等价替代。
+#!author=Luna
+
+[Script]
+http-response ^https?:\/\/gspe\d*-ssl\.ls\.apple\.com\/pep\/gcc script-path=https://raw.githubusercontent.com/xiafeii/loon-rule/main/Loon/Plugin/gcc-us.js, requires-body=true, tag=apple-news-gcc-us
+
+[Mitm]
+hostname = gspe1-ssl.ls.apple.com, gspe*-ssl.ls.apple.com
