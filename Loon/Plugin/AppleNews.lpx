@@ -1,0 +1,27 @@
+#!name=Hey News！
+#!desc=v3：Apple News（iOS / iPadOS / macOS，含普通新闻稿与 News+ 杂志）去广告 + 原生排版内中英双语对照（默认微软翻译，失败自动切谷歌）。由 Hey-sayiwanna/Surge-Modules 的 AppleNewsBilingual.sgmodule 转 Loon 版，脚本原生兼容 Loon、仍引用原仓库。QUIC 拦截靠订阅 block-quic=true 覆盖。
+#!author=Hey-sayiwanna（Loon 转换：Luna）
+#!homepage=https://github.com/Hey-sayiwanna/Surge-Modules
+
+[Argument]
+Traditional = switch, false, tag=繁体中文, desc=关=简体中文（默认），开=繁体中文
+Engine = select, "microsoft", "google", tag=翻译引擎, desc=microsoft=微软优先失败切谷歌，google=谷歌优先失败切微软
+Style = select, "双语精排", "双语原样", "双语空行", "仅译文", tag=译文样式
+
+[Rule]
+DOMAIN-SUFFIX,iadsdk.apple.com,REJECT
+DOMAIN,iadcontent.apple.com,REJECT
+DOMAIN,iadmoo.apple.com,REJECT
+DOMAIN,iadworkbench.apple.com,REJECT
+DOMAIN-SUFFIX,iad.apple.com,REJECT
+DOMAIN-SUFFIX,iad-apple.com,REJECT
+DOMAIN-SUFFIX,advp.apple.com,REJECT
+DOMAIN-SUFFIX,qwapi.com,REJECT
+DOMAIN,qwapi.apple.com,REJECT
+DOMAIN,banners.itunes.apple.com,REJECT
+
+[Script]
+http-response ^https?:\/\/c\.apple\.news\/(?:(?!AgEk)AgE[A-Za-z0-9_-]+|P\/1\/[^/?#]+\/imgfile(?:\?|$)) script-path=https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/AppleNews/AppleNewsBilingual.v3.js, requires-body=true, binary-body-mode=true, max-size=131072, timeout=15, argument=繁体中文={Traditional}&翻译引擎={Engine}&译文样式={Style}, tag=apple-news-bilingual
+
+[Mitm]
+hostname = c.apple.news
