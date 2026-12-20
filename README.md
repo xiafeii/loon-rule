@@ -26,3 +26,21 @@
 | 文件 | 说明 | 导入 |
 |---|---|---|
 | `Surge/Rule/Twitter.list` | Twitter/X 分流规则（blackmatrix7 原样镜像） | https://raw.githubusercontent.com/xiafeii/loon-rule/main/Surge/Rule/Twitter.list |
+
+### 插件（Plugin）
+
+| 文件 | 说明 |
+|---|---|
+| `Loon/Plugin/Spotify.lpx` | Spotify Premium/去广告/歌词翻译（LinkPass888 Surge 模块转 Loon） |
+| `Loon/Plugin/AppleNews.lpx` | Apple News 中英双语（Hey-sayiwanna 转 Loon） |
+| `Loon/Plugin/AppleNewsUnlock.lpx` + `gcc-us.js` | Apple News 地区解锁尝试（iOS 26+ 实测无效，留档） |
+
+### 备份（Loon/备份/，每周日自动同步）
+
+原作者源文件克隆存档，手机上仍用原地址自动更新，备份防原作者删除：
+
+- `规则/` 2 份 + `插件/` 9 个 + `脚本/` 21 份（非可莉作者）
+- `可莉插件/` 20 个（源：deanxizian/loon_to_surge 镜像）
+- `可莉规则/` 15 条（源：IamNewHands/loon-rules 镜像）
+- `可莉脚本/` 26 份（可莉脚本源：Tempoit/loon-kelee-archive；Sub-Store/Script-Hub/Cloudflare 脚本为原作者仓库）
+- 已装清单见 `Loon/清单.md`
