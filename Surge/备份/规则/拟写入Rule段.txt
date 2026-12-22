@@ -1,5 +1,5 @@
 # 拟写入 [Rule] 段全文（2026-12-22 比对后拟定，用户过目点头后写入；MCP 401 未写入）
-# 变化：新增 Google（美国节点，对齐 Loon）、ChinaASN（DIRECT，对齐 Loon ASN.China）两条；
+# 变化：新增 Google（美国节点，对齐 Loon）、ASN.China（DIRECT，对齐 Loon ASN.China）两条；
 # 其余与现行一致（Ash/华米/X 在前，广告拦截注释保留，FINAL 不变）。
 # > Ash订阅
 DOMAIN-KEYWORD,flowaccess,DIRECT
@@ -42,7 +42,7 @@ RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.
 RULE-SET,LAN,DIRECT
 # > ChinaCIDR
 RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list,DIRECT
-# > ChinaASN（新增，对齐 Loon ASN.China 直连）
-RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaASN.list,DIRECT
+# > ASN.China（新增，对齐 Loon ASN.China 直连）
+RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list,DIRECT
 # > DNS 查询失败走 Final 规则
 FINAL,Proxy,dns-failed

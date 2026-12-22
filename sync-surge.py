@@ -104,7 +104,7 @@ FILES = {
  '规则/China.list': 'https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.list',
  '规则/ChinaCIDR.list': 'https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list',
  '规则/Google.list': 'https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Google.list',
- '规则/ChinaASN.list': 'https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaASN.list',
+ '规则/ASN.China.list': 'https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list',
  '规则/Twitter.list': 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list',
 }
 base = pathlib.Path.home() / "workspace/proxy-rules/Surge/备份"
