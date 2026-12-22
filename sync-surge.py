@@ -80,6 +80,12 @@ FILES = {
  '脚本/sub-store-1.min.js': 'https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js',
  '原作者Loon/unicom.lpx': 'https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/loon/unicom/unicom.lpx',
  '原作者Loon/cmcc.lpx': 'https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/loon/cmcc/cmcc.lpx',
+ '模块/Spotify Premium.sgmodule': 'https://raw.githubusercontent.com/LinkPass888/Surge/main/sgmodule/Spotify.sgmodule',
+ '脚本/LinkPass888/Spotify-ads.js': 'https://raw.githubusercontent.com/LinkPass888/Surge/main/js/Spotify-ads.js',
+ '脚本/LinkPass888/Spotify-home.js': 'https://raw.githubusercontent.com/LinkPass888/Surge/main/js/Spotify-home.js',
+ '脚本/LinkPass888/Spotify-lyrics.js': 'https://raw.githubusercontent.com/LinkPass888/Surge/main/js/Spotify-lyrics.js',
+ '脚本/LinkPass888/Spotify-proto.js': 'https://raw.githubusercontent.com/LinkPass888/Surge/main/js/Spotify-proto.js',
+ '脚本/LinkPass888/Spotify-search.js': 'https://raw.githubusercontent.com/LinkPass888/Surge/main/js/Spotify-search.js',
 }
 base = pathlib.Path.home() / "workspace/proxy-rules/Surge/备份"
 changed, failed = [], []
