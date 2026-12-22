@@ -1,0 +1,13 @@
+#!name=中国联通
+#!desc=联通 Cookie 获取 + 每日 9:30 自动签到。启用后打开联通 App 触发 Cookie 抓取，需开启 MITM 并信任 Surge CA 证书。
+#!author=MaYIHEI
+#!icon=https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/unicom.png
+
+[Script]
+中国联通Cookie = type=http-request, pattern=^https:\/\/(m\.client|loginxhm|loginxx)\.10010\.com\/mobileService\/(onLine|radomLogin)\.htm, requires-body=true, max-size=0, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/unicom/unicom.js
+中国联通Cookie2 = type=http-response, pattern=^https:\/\/(m\.client|loginxhm|loginxx)\.10010\.com\/mobileService\/(onLine|radomLogin)\.htm, requires-body=true, max-size=0, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/unicom/unicom.js
+中国联通Cookie3 = type=http-request, pattern=^https:\/\/m\.client\.10010\.com\/mobileserviceimportant\/home\/queryUserInfoSeven, requires-body=false, max-size=0, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/unicom/unicom.js
+中国联通签到 = type=cron, cronexp="30 9 * * *", timeout=120, wake-system=1, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/unicom/unicom.js
+
+[MITM]
+hostname = %APPEND% m.client.10010.com, loginxhm.10010.com, loginxx.10010.com
