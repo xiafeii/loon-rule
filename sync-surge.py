@@ -29,7 +29,7 @@ FILES = {
  'modules/meiyan-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
  'modules/chelaile-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E8%BD%A6%E6%9D%A5%E4%BA%86%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
  'modules/gaode-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
- 'modules/iringo-weatherkit.sgmodule': 'https://raw.githubusercontent.com/NSRingo/WeatherKit/main/modules/iRingo.WeatherKit.Rewrite.sgmodule',
+ 'modules/iringo-weatherkit.sgmodule': 'https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.sgmodule',
  'modules/fries-dns.sgmodule': 'https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/sgmodule/DNS.sgmodule',
  'scripts/Bilibili/Bilibili_json_kokoryh.js': 'https://raw.githubusercontent.com/Tempoit/loon-kelee-archive/main/resources/Resource/JavaScript/Bilibili/Bilibili_json_kokoryh.js',
  'scripts/Bilibili/Bilibili_proto_request_kokoryh.js': 'https://raw.githubusercontent.com/Tempoit/loon-kelee-archive/main/resources/Resource/JavaScript/Bilibili/Bilibili_proto_request_kokoryh.js',
