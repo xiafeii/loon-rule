@@ -164,13 +164,64 @@ def convert_lpx(src, dst, name):
     dst.write_text(new)
     return True
 
-for lpx, mod, name in [('原作者Loon/unicom.lpx', '中国联通.sgmodule', '中国联通'),
-                       ('原作者Loon/cmcc.lpx', '中国移动.sgmodule', '中国移动')]:
+for lpx, mod, name, backup_name in [('原作者Loon/unicom.lpx', 'unicom.sgmodule', '中国联通', '中国联通.sgmodule'),
+                       ('原作者Loon/cmcc.lpx', 'cmcc.sgmodule', '中国移动', '中国移动.sgmodule')]:
     src = base / lpx
     if src.exists() and convert_lpx(src, base.parent / 'Module' / mod, name):
         changed.append(f'Module/{mod}（转换）')
-        # 同步一份到备份目录
-        shutil.copy2(base.parent / 'Module' / mod, base / '模块' / mod)
+        # 同步一份到备份目录（备份保留中文名）
+        shutil.copy2(base.parent / 'Module' / mod, base / '模块' / backup_name)
+
+# --- 分类副本生成（英文文件名，内部中文名/分类不变） ---
+# 备份模块文件名 -> (英文副本文件名, 分类)
+CATEGORY_COPIES = {
+ 'Ali-DNS over QUIC.sgmodule': ('ali-dns-quic.sgmodule', '工具'),
+ 'BoxJs.sgmodule': ('boxjs.sgmodule', '工具'),
+ 'DNS防泄露.sgmodule': ('dns-leak-protect.sgmodule', '工具'),
+ 'Google重定向.sgmodule': ('google-redirect.sgmodule', '工具'),
+ 'HTTPDNS拦截器.sgmodule': ('httpdns-blocker.sgmodule', '工具'),
+ 'IPA工具箱助手.sgmodule': ('ipa-toolbox.sgmodule', '工具'),
+ 'Script-Hub.sgmodule': ('script-hub.sgmodule', '工具'),
+ 'Siri 大模型.sgmodule': ('siri-llm.sgmodule', '工具'),
+ 'Spotify Premium.sgmodule': ('spotify-premium.sgmodule', '去广告'),
+ 'Sub-Store.sgmodule': ('sub-store.sgmodule', '工具'),
+ 'Surge Pro.sgmodule': ('surge-pro.sgmodule', '工具'),
+ 'YouTube双语翻译.sgmodule': ('youtube-translate.sgmodule', '工具'),
+ 'Youtube (Music) Enhance.sgmodule': ('youtube-enhance.sgmodule', '去广告'),
+ '☁️ Cloudflare_ 1️⃣ 1.1.1.1 with WARP.sgmodule': ('cloudflare-warp.sgmodule', '工具'),
+ '京东去广告.sgmodule': ('jd-noads.sgmodule', '去广告'),
+ '京东比价.sgmodule': ('jd-price-compare.sgmodule', '工具'),
+ '代理链路检测.sgmodule': ('proxy-link-check.sgmodule', '工具'),
+ '可莉广告过滤器.sgmodule': ('kelee-ad-filter.sgmodule', '去广告'),
+ '哔哩哔哩去广告.sgmodule': ('bilibili-noads.sgmodule', '去广告'),
+ '广告平台拦截器.sgmodule': ('ad-platform-blocker.sgmodule', '去广告'),
+ '流媒体解锁检测.sgmodule': ('stream-unlock-check.sgmodule', '工具'),
+ '淘宝去广告.sgmodule': ('taobao-noads.sgmodule', '去广告'),
+ '滴滴出行去广告.sgmodule': ('didi-noads.sgmodule', '去广告'),
+ '网络信息 𝕏.sgmodule': ('network-info.sgmodule', '工具'),
+ '网络接口信息.sgmodule': ('interface-info.sgmodule', '工具'),
+ '美颜相机去广告.sgmodule': ('meiyan-noads.sgmodule', '去广告'),
+ '车来了去广告.sgmodule': ('chelaile-noads.sgmodule', '去广告'),
+ '高德地图去广告.sgmodule': ('gaode-noads.sgmodule', '去广告'),
+ '\uf8ff iRingo_ 🌤 \uf8ffWeatherKit.sgmodule': ('iringo-weatherkit.sgmodule', '工具'),
+ '🍟 Fries_ 🌐 DNS enhanced.sgmodule': ('fries-dns.sgmodule', '工具'),
+}
+cat_dir = base.parent / 'modules'
+cat_dir.mkdir(parents=True, exist_ok=True)
+for src_name, (out_name, category) in CATEGORY_COPIES.items():
+    src = base / '模块' / src_name
+    if not src.exists():
+        failed.append(f'分类副本源缺失 {src_name}')
+        continue
+    text = src.read_text(errors='ignore')
+    if re.search(r'^#!category\s*=.*$', text, re.M):
+        text = re.sub(r'^#!category\s*=.*$', f'#!category={category}', text, count=1, flags=re.M)
+    else:
+        text = re.sub(r'^(#!name\s*=.*)$', rf'\1\n#!category={category}', text, count=1, flags=re.M)
+    dst = cat_dir / out_name
+    if not dst.exists() or dst.read_text(errors='ignore') != text:
+        dst.write_text(text)
+        changed.append(f'modules/{out_name}（分类副本）')
 
 print("CHANGED:", " ".join(changed) if changed else "none")
 if failed:

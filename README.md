@@ -20,8 +20,8 @@
 
 | 文件 | 说明 | 导入 |
 |---|---|---|
-| `Surge/Module/中国联通.sgmodule` | 中国联通签到（每日 9:30，Cookie 只存手机本地，模块不含 Cookie） | https://raw.githubusercontent.com/xiafeii/proxy-rules/main/Surge/Module/中国联通.sgmodule |
-| `Surge/Module/中国移动.sgmodule` | 中国移动签到（每日 8:20，同上） | https://raw.githubusercontent.com/xiafeii/proxy-rules/main/Surge/Module/中国移动.sgmodule |
+| `Surge/Module/unicom.sgmodule` | 中国联通签到（每日 9:30，Cookie 只存手机本地，模块不含 Cookie） | https://raw.githubusercontent.com/xiafeii/proxy-rules/main/Surge/Module/unicom.sgmodule |
+| `Surge/Module/cmcc.sgmodule` | 中国移动签到（每日 8:20，同上） | https://raw.githubusercontent.com/xiafeii/proxy-rules/main/Surge/Module/cmcc.sgmodule |
 | `Surge/Module/YouTube.Enhance.sgmodule` | YouTube 去广告（Maasea 版，脚本引上游自动更新） | https://raw.githubusercontent.com/xiafeii/proxy-rules/main/Surge/Module/YouTube.Enhance.sgmodule |
 
 ### 规则（Rule）
@@ -79,4 +79,4 @@
 - `规则/` 20 份分流规则集（@Rabbit-Spec 19 份 + @blackmatrix7 Twitter 1 份；Google/ChinaASN 为拟新增已先备份）
 - 每周日 `sync-surge.py` 随原作者更新，变化时旧版保留为同名 `.prev`（一代）
 
-- `Surge/分类副本/`：已装模块的改分类副本（去广告/工具两类，与原作者版仅 `#!category` 不同），一键安装页逐个重装用。
+- `Surge/modules/`：已装模块的改分类副本（英文/拼音文件名）（去广告/工具两类，与原作者版仅 `#!category` 不同），一键安装页逐个重装用。
