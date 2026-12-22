@@ -38,15 +38,15 @@
 | `Loon/Plugin/AppleNews.lpx` | Apple News 中英双语（Hey-sayiwanna 转 Loon） |
 | `Loon/Plugin/AppleNewsUnlock.lpx` + `gcc-us.js` | Apple News 地区解锁尝试（iOS 26+ 实测无效，留档） |
 
-### 备份（Loon/备份/，每周日自动同步）
+### 备份（Loon/backup/，每周日自动同步）
 
 原作者源文件克隆存档，手机上仍用原地址自动更新，备份防原作者删除：
 
-- `规则/` 2 份 + `插件/` 9 个 + `脚本/` 21 份（非可莉作者）
-- `可莉插件/` 20 个（源：deanxizian/loon_to_surge 镜像）
-- `可莉规则/` 15 条（源：IamNewHands/loon-rules 镜像）
-- `可莉脚本/` 26 份（可莉脚本源：Tempoit/loon-kelee-archive；Sub-Store/Script-Hub/Cloudflare 脚本为原作者仓库）
-- 已装清单见 `Loon/清单.md`
+- `rules/` 2 份 + `plugins/` 9 个 + `scripts/` 21 份（非可莉作者）
+- `kelee-plugins/` 20 个（源：deanxizian/loon_to_surge 镜像）
+- `kelee-rules/` 15 条（源：IamNewHands/loon-rules 镜像）
+- `kelee-scripts/` 26 份（可莉脚本源：Tempoit/loon-kelee-archive；Sub-Store/Script-Hub/Cloudflare 脚本为原作者仓库）
+- 已装清单见 `Loon/INDEX.md`
 
 ## 事先声明
 
@@ -70,13 +70,13 @@
 - kokoryh（Bilibili 相关脚本，见可莉插件引用）
 - 本人 @xiafeii 整理：MercedesBenz.lsr、AppleIntelligence.lsr、Spotify/AppleNews 的 Loon 转换版
 
-### 备份（Surge/备份/，每周日自动同步）
+### 备份（Surge/backup/，每周日自动同步）
 
-手机已装模块（启用 33 + 禁用 5，内部模块除外）原作者源文件克隆存档，清单见 `Surge/清单.md`：
+手机已装模块（启用 33 + 禁用 5，内部模块除外）原作者源文件克隆存档，清单见 `Surge/INDEX.md`：
 
-- `模块/` 35 份 .sgmodule：可莉系 20 个（源：hub.kelee.one，经公开镜像 @deanxizian/loon_to_surge 同步）；原作者直连 10 个（@SirilLM、@VirgilClyne、@NSRingo、@Maasea、@LinkPass888 Spotify Premium、@Rabbit-Spec、@xream）；@MaYIHEI 中国移动/联通为原作者 Loon 插件克隆（`原作者Loon/`）自动转换；无源 4 个为手机已装原文存档（Cloudflare WARP、0 TUN Only、Google重定向、Ali-DNS over QUIC）
-- `脚本/` 52 份模块引用的原作者脚本（可莉脚本经公开镜像 @Tempoit/loon-kelee-archive 同步）
-- `规则/` 20 份分流规则集（@Rabbit-Spec 19 份 + @blackmatrix7 Twitter 1 份；Google/ChinaASN 为拟新增已先备份）
+- `modules/` 35 份 .sgmodule：可莉系 20 个（源：hub.kelee.one，经公开镜像 @deanxizian/loon_to_surge 同步）；原作者直连 10 个（@SirilLM、@VirgilClyne、@NSRingo、@Maasea、@LinkPass888 Spotify Premium、@Rabbit-Spec、@xream）；@MaYIHEI 中国移动/联通为原作者 Loon 插件克隆（`loon-original/`）自动转换；无源 4 个为手机已装原文存档（Cloudflare WARP、0 TUN Only、Google重定向、Ali-DNS over QUIC）
+- `scripts/` 52 份模块引用的原作者脚本（可莉脚本经公开镜像 @Tempoit/loon-kelee-archive 同步）
+- `rules/` 20 份分流规则集（@Rabbit-Spec 19 份 + @blackmatrix7 Twitter 1 份；Google/ChinaASN 为拟新增已先备份）
 - 每周日 `sync-surge.py` 随原作者更新，变化时旧版保留为同名 `.prev`（一代）
 
 - `Surge/modules/`：已装模块的改分类副本（英文/拼音文件名）（去广告/工具两类，与原作者版仅 `#!category` 不同），一键安装页逐个重装用。
