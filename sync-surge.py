@@ -133,7 +133,7 @@ def convert_lpx(src, dst, name):
             continue
         if line.startswith('hostname ='):
             mitm = line.split('=', 1)[1].strip()
-    out = [f"#!name={name}", f"#!desc={meta.get('desc','')}", "#!category=Luna自制",
+    out = [f"#!name={name}", f"#!desc={meta.get('desc','')}［根据原作者 MaYIHEI 的 Loon 插件转换制作，纯个人自用］", "#!category=Luna自制",
            f"#!author={meta.get('author','MaYIHEI')}（Loon 版转换）", f"#!icon={meta.get('icon','')}", "",
            "[Script]"] + scripts + ["", "[MITM]", f"hostname = %APPEND% {mitm}", ""]
     new = "\n".join(out)

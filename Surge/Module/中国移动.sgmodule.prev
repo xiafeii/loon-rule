@@ -9,6 +9,7 @@
 中国移动 Cookie2 = type=http-request, pattern=^https:\/\/clientaccess\.10086\.cn\/biz-orange\/BN\/scoreQueryService\/getScoreQuery, requires-body=true, max-size=0, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/cmcc/cmcc.js
 中国移动 Cookie3 = type=http-request, pattern=^https:\/\/h5\.bj\.10086\.cn\/ActSignIn2023\/doPrize, requires-body=false, max-size=0, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/cmcc/cmcc.js
 中国移动签到 = type=cron, cronexp="20 8 * * *", timeout=60, wake-system=1, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/cmcc/cmcc.js
+小组件 · 中国移动 = type=http-request, pattern=^http:\/\/1\.1\.1\.1\/checkin\/cmcc(\?|$), requires-body=false, max-size=0, script-path=https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/app/cmcc/cmcc.js
 
 [MITM]
 hostname = %APPEND% client.app.coc.10086.cn, clientaccess.10086.cn, h5.bj.10086.cn
