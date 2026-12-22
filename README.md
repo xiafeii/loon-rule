@@ -69,3 +69,11 @@
 - @blackmatrix7（Twitter 分流规则）
 - kokoryh（Bilibili 相关脚本，见可莉插件引用）
 - 本人 @xiafeii 整理：MercedesBenz.lsr、AppleIntelligence.lsr、Spotify/AppleNews 的 Loon 转换版
+
+### 备份（Surge/备份/，每周日自动同步）
+
+手机已装模块（启用 33 + 禁用 5，内部模块除外）原作者源文件克隆存档，清单见 `Surge/清单.md`：
+
+- `模块/` 35 份 .sgmodule：可莉系 20 个（源：hub.kelee.one，经公开镜像 @deanxizian/loon_to_surge 同步）；原作者直连 9 个（@SirilLM、@VirgilClyne、@NSRingo、@Maasea、@app2smile、@Rabbit-Spec、@xream）；无源 6 个为手机已装原文存档（@MaYIHEI 中国移动/联通、Cloudflare WARP、0 TUN Only、Google重定向、Ali-DNS over QUIC）
+- `脚本/` 47 份模块引用的原作者脚本（可莉脚本经公开镜像 @Tempoit/loon-kelee-archive 同步）
+- 每周日 `sync-surge.py` 随原作者更新，变化时旧版保留为同名 `.prev`（一代）
