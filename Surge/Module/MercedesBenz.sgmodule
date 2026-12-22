@@ -1,5 +1,5 @@
 #!name=梅赛德斯-奔驰
-#!desc=奔驰 App 全部域名直连。2026-12-18 实抓 184 条 + 2026-12-22 Surge MCP 抓包 97 条整理：奔驰自有 + 高德/个推/LaunchDarkly/字节统计等第三方依赖。微信域名按用户要求不加。
+#!desc=奔驰 App 全部域名直连。2026-12-18 实抓 184 条 + 2026-12-22 Surge MCP 抓包 607 条全 App 点遍整理：奔驰自有 + 高德/个推/LaunchDarkly/字节统计等第三方依赖。微信域名按用户要求不加。
 #!author=xiafeii
 
 [Rule]
@@ -15,3 +15,12 @@ DOMAIN-KEYWORD,gepush,DIRECT
 DOMAIN-SUFFIX,launchdarkly.com,DIRECT
 DOMAIN-SUFFIX,snssdk.com,DIRECT
 DOMAIN,udmstorageprod.blob.core.windows.net,DIRECT
+DOMAIN-SUFFIX,mercedes-benz-finance.com.cn,DIRECT
+DOMAIN-KEYWORD,mystar,DIRECT
+DOMAIN-SUFFIX,miaozhen.com,DIRECT
+DOMAIN-SUFFIX,alicdn.com,DIRECT
+DOMAIN,api.map.baidu.com,DIRECT
+DOMAIN,dlswbr.baidu.com,DIRECT
+DOMAIN-SUFFIX,jpush.cn,DIRECT
+DOMAIN-SUFFIX,autonavi.com,DIRECT
+DOMAIN,cdn.appdynamics.com,DIRECT
