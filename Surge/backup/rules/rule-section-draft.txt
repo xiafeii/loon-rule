@@ -1,0 +1,48 @@
+# 拟写入 [Rule] 段全文（2026-12-22 比对后拟定，用户过目点头后写入；MCP 401 未写入）
+# 变化：新增 Google（美国节点，对齐 Loon）、ASN.China（DIRECT，对齐 Loon ASN.China）两条；
+# 其余与现行一致（Ash/华米/X 在前，广告拦截注释保留，FINAL 不变）。
+# > Ash订阅
+DOMAIN-KEYWORD,flowaccess,DIRECT
+# > 小米-微信运动刷步
+DOMAIN,api-user.huami.com,DIRECT
+DOMAIN,account.huami.com,DIRECT
+# > 广告拦截/隐私保护/病毒拦截/钓鱼和诈骗域名拦截（默认禁用）
+# DOMAIN-SET,https://ruleset.skk.moe/List/domainset/reject.conf,REJECT
+# RULE-SET,https://ruleset.skk.moe/List/non_ip/reject.conf,REJECT,extended-matching
+# > X（Twitter）
+RULE-SET,https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list,美国节点
+# > AIGC
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/AIGC.list,AIGC
+# > Apple
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Apple.list,Apple
+# > Google（新增，对齐 Loon 美国时延优选）
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Google.list,美国节点
+# > Microsoft
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Microsoft.list,Microsoft
+# > Telegram
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Telegram.list,Telegram
+# > Game
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Game.list,Game
+# > PayPal
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/PayPal.list,PayPal
+# > Media
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/YouTube.list,YouTube
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Netflix.list,Netflix
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Disney.list,Disney+
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Spotify.list,Spotify
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/TikTok.list,TikTok
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/BiliBili.list,BiliBili
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaMedia.list,DIRECT
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/GlobalMedia.list,GlobalMedia
+# > Proxy
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Proxy.list,Proxy
+# > China
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/China.list,DIRECT
+# > LAN
+RULE-SET,LAN,DIRECT
+# > ChinaCIDR
+RULE-SET,https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/ChinaCIDR.list,DIRECT
+# > ASN.China（新增，对齐 Loon ASN.China 直连）
+RULE-SET,https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list,DIRECT
+# > DNS 查询失败走 Final 规则
+FINAL,Proxy,dns-failed
