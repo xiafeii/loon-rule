@@ -594,3 +594,64 @@ DOMAIN, ai.zenifra.com
 
 # ZenMux
 DOMAIN, zenmux.ai
+# Muse / Meta AI (Luna 补)
+DOMAIN-SUFFIX, muse.ai
+DOMAIN-SUFFIX, meta.ai
+DOMAIN-SUFFIX, meta.com
+DOMAIN-SUFFIX, metaaivm.com
+
+# Midjourney (Luna 补)
+DOMAIN-SUFFIX, midjourney.com
+
+# Runway (Luna 补)
+DOMAIN-SUFFIX, runwayml.com
+DOMAIN-SUFFIX, runway.com
+
+# Character.AI (Luna 补)
+DOMAIN-SUFFIX, character.ai
+
+# Cursor (Luna 补)
+DOMAIN-SUFFIX, cursor.com
+DOMAIN-SUFFIX, cursor.sh
+
+# Windsurf (Luna 补)
+DOMAIN-SUFFIX, windsurf.com
+DOMAIN-SUFFIX, codeium.com
+
+# Replicate (Luna 补)
+DOMAIN-SUFFIX, replicate.com
+DOMAIN-SUFFIX, replicate.delivery
+
+# ElevenLabs (Luna 补)
+DOMAIN-SUFFIX, elevenlabs.io
+
+# Suno (Luna 补)
+DOMAIN-SUFFIX, suno.com
+DOMAIN-SUFFIX, suno.ai
+
+# Pika (Luna 补)
+DOMAIN-SUFFIX, pika.art
+
+# Luma AI (Luna 补)
+DOMAIN-SUFFIX, lumalabs.ai
+
+# Stability AI (Luna 补)
+DOMAIN-SUFFIX, stability.ai
+
+# Leonardo AI (Luna 补)
+DOMAIN-SUFFIX, leonardo.ai
+
+# Ideogram (Luna 补)
+DOMAIN-SUFFIX, ideogram.ai
+
+# Krea (Luna 补)
+DOMAIN-SUFFIX, krea.ai
+
+# Black Forest Labs / Flux (Luna 补)
+DOMAIN-SUFFIX, bfl.ai
+
+# OpenRouter (Luna 补)
+DOMAIN-SUFFIX, openrouter.ai
+
+# Venice AI (Luna 补)
+DOMAIN-SUFFIX, venice.ai
