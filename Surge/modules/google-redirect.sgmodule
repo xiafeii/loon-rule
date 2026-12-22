@@ -1,5 +1,5 @@
 #!name=Google重定向
-#!desc=CN谷歌重定向
+#!desc=CN谷歌重定向（2026-12-22 更新）
 #!category=工具
 [URL Rewrite]
 ^https?:\/\/www\.g(oogle)?\.cn https://www.google.com 307
