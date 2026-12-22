@@ -1,0 +1,31 @@
+# 梅赛德斯-奔驰 App 规则集（Loon）
+# 2026-12-18 实抓奔驰 App 184 条请求整理：奔驰自有域名 + 第三方依赖
+# 用法：远程规则 policy 选 DIRECT
+
+# 奔驰自有
+DOMAIN-SUFFIX,mercedes-benz.com.cn
+DOMAIN-SUFFIX,mercedes-benz.com
+DOMAIN-SUFFIX,corpinter.net.cn
+
+# 地图（高德）
+DOMAIN-SUFFIX,amap.com
+
+# 微软中国云存储（教程/图片）
+DOMAIN-SUFFIX,chinacloudapi.cn
+
+# 腾讯云 COS（商城图片）
+DOMAIN-KEYWORD,mystar-prod-store-redesign
+
+# 推送（个推）
+DOMAIN-SUFFIX,getui.com
+DOMAIN-KEYWORD,gepush
+
+# 功能开关（LaunchDarkly）
+DOMAIN-SUFFIX,launchdarkly.com
+
+
+# 字节统计
+DOMAIN-SUFFIX,snssdk.com
+
+# 微软云存储（全球区，实抓 1 个）
+DOMAIN,udmstorageprod.blob.core.windows.net
