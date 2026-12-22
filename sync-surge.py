@@ -78,6 +78,8 @@ FILES = {
  '脚本/response.bundle.js': 'https://github.com/NSRingo/WeatherKit/releases/download/v4.0.0-beta5/response.bundle.js',
  '脚本/sub-store-0.min.js': 'https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-0.min.js',
  '脚本/sub-store-1.min.js': 'https://github.com/sub-store-org/Sub-Store/releases/latest/download/sub-store-1.min.js',
+ '原作者Loon/unicom.lpx': 'https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/loon/unicom/unicom.lpx',
+ '原作者Loon/cmcc.lpx': 'https://raw.githubusercontent.com/MaYIHEI/paperclip/refs/heads/main/loon/cmcc/cmcc.lpx',
 }
 base = pathlib.Path.home() / "workspace/proxy-rules/Surge/备份"
 changed, failed = [], []
@@ -100,6 +102,50 @@ for rel, url in FILES.items():
         changed.append(rel)
     else:
         tmp.unlink()
+
+# --- MaYIHEI Loon 插件 -> Surge 模块转换（联通/移动） ---
+import re
+def convert_lpx(src, dst, name):
+    text = src.read_text()
+    meta = dict(re.findall(r'^#!(name|desc|author|icon)=(.*)$', text, re.M))
+    scripts, mitm, seen = [], '', {}
+    for line in text.splitlines():
+        m = re.match(r'(request|response) if \$\{url\} ~= /(.+)/i then script\("([^"]+)"[^)]*\) with tag="([^"]+)"(.*)', line)
+        if m:
+            kind, pattern, url, tag, rest = m.groups()
+            seen[tag] = seen.get(tag, 0) + 1
+            sname = tag if seen[tag] == 1 else f"{tag}{seen[tag]}"
+            rb = 'true' if 'requires_body=true' in rest else 'false'
+            typ = 'http-request' if kind == 'request' else 'http-response'
+            scripts.append(f"{sname} = type={typ}, pattern={pattern}, requires-body={rb}, max-size=0, script-path={url}")
+            continue
+        m = re.match(r'cron "([^"]+)" then script\("([^"]+)"[^)]*\) with tag="([^"]+)"(.*)', line)
+        if m:
+            cron, url, tag, rest = m.groups()
+            timeout = re.search(r'timeout=(\d+)', rest)
+            scripts.append(f'{tag} = type=cron, cronexp="{cron}", timeout={timeout.group(1) if timeout else 60}, wake-system=1, script-path={url}')
+            continue
+        if line.startswith('hostname ='):
+            mitm = line.split('=', 1)[1].strip()
+    out = [f"#!name={name}", f"#!desc={meta.get('desc','')}", "#!category=Luna自制",
+           f"#!author={meta.get('author','MaYIHEI')}（Loon 版转换）", f"#!icon={meta.get('icon','')}", "",
+           "[Script]"] + scripts + ["", "[MITM]", f"hostname = %APPEND% {mitm}", ""]
+    new = "\n".join(out)
+    if dst.exists() and dst.read_text() == new:
+        return False
+    if dst.exists():
+        shutil.copy2(dst, dst.with_suffix(dst.suffix + ".prev"))
+    dst.write_text(new)
+    return True
+
+for lpx, mod, name in [('原作者Loon/unicom.lpx', '中国联通.sgmodule', '中国联通'),
+                       ('原作者Loon/cmcc.lpx', '中国移动.sgmodule', '中国移动')]:
+    src = base / lpx
+    if src.exists() and convert_lpx(src, base.parent / 'Module' / mod, name):
+        changed.append(f'Module/{mod}（转换）')
+        # 同步一份到备份目录
+        shutil.copy2(base.parent / 'Module' / mod, base / '模块' / mod)
+
 print("CHANGED:", " ".join(changed) if changed else "none")
 if failed:
     print("FAILED:", "; ".join(failed))
