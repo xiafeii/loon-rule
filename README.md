@@ -78,3 +78,5 @@
 - `脚本/` 52 份模块引用的原作者脚本（可莉脚本经公开镜像 @Tempoit/loon-kelee-archive 同步）
 - `规则/` 20 份分流规则集（@Rabbit-Spec 19 份 + @blackmatrix7 Twitter 1 份；Google/ChinaASN 为拟新增已先备份）
 - 每周日 `sync-surge.py` 随原作者更新，变化时旧版保留为同名 `.prev`（一代）
+
+- `Surge/分类副本/`：已装模块的改分类副本（去广告/工具两类，与原作者版仅 `#!category` 不同），一键安装页逐个重装用。
