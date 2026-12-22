@@ -655,3 +655,18 @@ DOMAIN-SUFFIX, openrouter.ai
 
 # Venice AI (Luna 补)
 DOMAIN-SUFFIX, venice.ai
+
+# 国际大厂 AI 补全 (Luna 补 2026-12-23)
+DOMAIN-SUFFIX, ai.google.dev
+DOMAIN-SUFFIX, generativelanguage.googleapis.com
+DOMAIN-SUFFIX, aiplatform.googleapis.com
+DOMAIN-SUFFIX, notebooklm.google.com
+DOMAIN-SUFFIX, copilot.microsoft.com
+DOMAIN-SUFFIX, openai.azure.com
+DOMAIN-SUFFIX, bedrock-runtime.amazonaws.com
+DOMAIN-SUFFIX, graph.meta.com
+DOMAIN-SUFFIX, ar.graph.meta.com
+DOMAIN-SUFFIX, hatch.metaaivm.com
+DOMAIN-SUFFIX, hatch-api.meta.ai
+DOMAIN-SUFFIX, meta.ai
+DOMAIN-SUFFIX, meta.com
