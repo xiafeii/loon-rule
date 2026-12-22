@@ -64,8 +64,8 @@ DOMAIN-SUFFIX,anthropic.com,{{{policy}}}
 DOMAIN-SUFFIX,claude.ai,{{{policy}}}
 DOMAIN-SUFFIX,claude.com,{{{policy}}}
 DOMAIN-SUFFIX,claudeusercontent.com,{{{policy}}}
-IP-CIDR,160.79.104.0/23,no-resolve,{{{policy}}}
-IP-CIDR6,2607:6bc0::/48,no-resolve,{{{policy}}}
+IP-CIDR,160.79.104.0/23,{{{policy}}},no-resolve
+IP-CIDR6,2607:6bc0::/48,{{{policy}}},no-resolve
 DOMAIN-SUFFIX,grazie.ai,{{{policy}}}
 DOMAIN-SUFFIX,grazie.aws.intellij.net,{{{policy}}}
 DOMAIN-SUFFIX,jetbrains.ai,{{{policy}}}
