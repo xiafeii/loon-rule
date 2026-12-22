@@ -31,6 +31,7 @@ FILES = {
  'modules/gaode-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
  'modules/iringo-weatherkit.sgmodule': 'https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.sgmodule',
  'modules/fries-dns.sgmodule': 'https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/sgmodule/DNS.sgmodule',
+ 'modules/cloudflare-warp.sgmodule': 'https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule',
  'scripts/Bilibili/Bilibili_json_kokoryh.js': 'https://raw.githubusercontent.com/Tempoit/loon-kelee-archive/main/resources/Resource/JavaScript/Bilibili/Bilibili_json_kokoryh.js',
  'scripts/Bilibili/Bilibili_proto_request_kokoryh.js': 'https://raw.githubusercontent.com/Tempoit/loon-kelee-archive/main/resources/Resource/JavaScript/Bilibili/Bilibili_proto_request_kokoryh.js',
  'scripts/Bilibili/Bilibili_proto_response_kokoryh.js': 'https://raw.githubusercontent.com/Tempoit/loon-kelee-archive/main/resources/Resource/JavaScript/Bilibili/Bilibili_proto_response_kokoryh.js',
