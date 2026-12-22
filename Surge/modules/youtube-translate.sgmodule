@@ -11,6 +11,7 @@
 #!date=2026-10-02 13:57:49
 #!requirement=CORE_VERSION>=20
 #!arguments=Type:Official,AutoCC:true,ShowOnly:true,Position:Forward
+#!arguments-desc=Type: [Official, Translate] 官方字幕/翻译字幕；AutoCC/ShowOnly: [true, false]；Position: [Forward, Reverse] 字幕顺序
 
 [Script]
 JSON·YouTube播放器请求 = type=http-request, pattern=(?i:^https?:\/\/(www|m|tv)\.youtube\.com\/youtubei\/v1\/player\?(.*)), script-path=https://kelee.one/Resource/JavaScript/YouTube/YouTube_Subtitles_Translate/YouTube_Subtitles_request.js, timeout=20, requires-body=true, argument="Type={{{Type}}}&AutoCC={{{AutoCC}}}&ShowOnly={{{ShowOnly}}}&Position={{{Position}}}"

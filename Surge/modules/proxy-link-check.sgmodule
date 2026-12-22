@@ -9,6 +9,7 @@
 #!date=2026-10-02 13:57:49
 #!requirement=CORE_VERSION>=20
 #!arguments=Policy:PROXY
+#!arguments-desc=Policy 填要检测的策略组名称，默认 PROXY
 
 [Script]
 代理链路检测 = type=generic, script-path=https://kelee.one/Resource/JavaScript/NodeLinkCheck/NodeLinkCheck.js, timeout=300, argument="policy={{{Policy}}}"
