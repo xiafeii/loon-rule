@@ -76,4 +76,5 @@
 
 - `模块/` 35 份 .sgmodule：可莉系 20 个（源：hub.kelee.one，经公开镜像 @deanxizian/loon_to_surge 同步）；原作者直连 10 个（@SirilLM、@VirgilClyne、@NSRingo、@Maasea、@LinkPass888 Spotify Premium、@Rabbit-Spec、@xream）；@MaYIHEI 中国移动/联通为原作者 Loon 插件克隆（`原作者Loon/`）自动转换；无源 4 个为手机已装原文存档（Cloudflare WARP、0 TUN Only、Google重定向、Ali-DNS over QUIC）
 - `脚本/` 52 份模块引用的原作者脚本（可莉脚本经公开镜像 @Tempoit/loon-kelee-archive 同步）
+- `规则/` 20 份分流规则集（@Rabbit-Spec 19 份 + @blackmatrix7 Twitter 1 份；Google/ChinaASN 为拟新增已先备份）
 - 每周日 `sync-surge.py` 随原作者更新，变化时旧版保留为同名 `.prev`（一代）
