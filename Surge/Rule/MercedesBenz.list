@@ -1,0 +1,26 @@
+# NAME: MercedesBenz
+# 用途: 奔驰 App 域名直连，含金融、地图、推送等第三方依赖。实抓整理。
+# 说明: 策略选 DIRECT；放在通用代理规则之前。
+# updated: 2026-12-23
+
+DOMAIN-SUFFIX,mercedes-benz.com.cn
+DOMAIN-SUFFIX,mercedes-benz.com
+DOMAIN-SUFFIX,corpinter.net.cn
+DOMAIN-SUFFIX,amap.com
+DOMAIN-SUFFIX,chinacloudapi.cn
+DOMAIN-KEYWORD,mystar-prod-store-redesign
+DOMAIN-SUFFIX,getui.com
+DOMAIN-SUFFIX,getui.net
+DOMAIN-KEYWORD,gepush
+DOMAIN-SUFFIX,launchdarkly.com
+DOMAIN-SUFFIX,snssdk.com
+DOMAIN,udmstorageprod.blob.core.windows.net
+DOMAIN-SUFFIX,mercedes-benz-finance.com.cn
+DOMAIN-KEYWORD,mystar
+DOMAIN-SUFFIX,miaozhen.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN,api.map.baidu.com
+DOMAIN,dlswbr.baidu.com
+DOMAIN-SUFFIX,jpush.cn
+DOMAIN-SUFFIX,autonavi.com
+DOMAIN,cdn.appdynamics.com

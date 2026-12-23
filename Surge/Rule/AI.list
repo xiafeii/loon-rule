@@ -670,6 +670,7 @@ DOMAIN-SUFFIX, hatch.metaaivm.com
 DOMAIN-SUFFIX, hatch-api.meta.ai
 DOMAIN-SUFFIX, meta.ai
 DOMAIN-SUFFIX, meta.com
-# Siri ChatGPT extension (Apple relay, 2026-12-23)
-DOMAIN-SUFFIX,guzzoni.apple.com
-DOMAIN-SUFFIX,apple-relay.apple.com
+# OpenAI 客户端依赖 (Luna 补 2026-12-23)
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN,api.statsig.com
