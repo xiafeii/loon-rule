@@ -1,0 +1,18 @@
+#!name=Spotify歌词增强（旧版）
+#!desc=将Spotify的外语歌词翻译为简体中文，并提供双语翻译支持。［可莉 Loon 插件转换 Surge 模块，纯个人自用；与 Spotify去广告（旧版）搭配使用］（2026-12-23 更新）
+#!author=VirgilClyne[https://github.com/VirgilClyne]
+#!category=工具
+#!homepage=https://hub.kelee.one
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Spotify.png
+
+[Script]
+跟踪响应JSON = type=http-response,pattern=^https?:\/\/api\.spotify\.com\/v1\/tracks\?,requires-body=true,timeout=10,script-update-interval=86400,script-path=https://kelee.one/Resource/JavaScript/Spotify/Spotify_response.js
+歌词请求JSON = type=http-request,pattern=^https?:\/\/spclient\.wg\.spotify\.com\/color-lyrics\/v2\/track\/(.+)\?(.*)format=json,requires-body=true,timeout=10,script-update-interval=86400,script-path=https://kelee.one/Resource/JavaScript/Spotify/Spotify_request.js
+歌词请求Proto = type=http-request,pattern=^https?:\/\/spclient\.wg\.spotify\.com\/color-lyrics\/v2\/track\/\w+\?(.*),requires-body=true,binary-body-mode=true,timeout=10,script-update-interval=86400,script-path=https://kelee.one/Resource/JavaScript/Spotify/Spotify_request.js
+翻译歌词响应JSON = type=http-response,pattern=^https?:\/\/spclient\.wg\.spotify\.com\/color-lyrics\/v2\/track\/(.+)\?(.*)format=json(.*)subtype=Translate,requires-body=true,timeout=10,script-update-interval=86400,script-path=https://kelee.one/Resource/JavaScript/Spotify/Translate_response.js
+翻译歌词响应Proto = type=http-response,pattern=^https?:\/\/spclient\.wg\.spotify\.com\/color-lyrics\/v2\/track\/\w+\?(.*)subtype=Translate,requires-body=true,binary-body-mode=true,timeout=10,script-update-interval=86400,script-path=https://kelee.one/Resource/JavaScript/Spotify/Translate_response.js
+外部歌词响应JSON = type=http-response,pattern=^https?:\/\/spclient\.wg\.spotify\.com\/color-lyrics\/v2\/track\/(.+)\?(.*)format=json(.*)subtype=External,requires-body=true,timeout=10,script-update-interval=86400,script-path=https://kelee.one/Resource/JavaScript/Spotify/External_Lyrics_response.js
+外部歌词响应Proto = type=http-response,pattern=^https?:\/\/spclient\.wg\.spotify\.com\/color-lyrics\/v2\/track\/\w+\?(.*)subtype=External,requires-body=true,binary-body-mode=true,timeout=10,script-update-interval=86400,script-path=https://kelee.one/Resource/JavaScript/Spotify/External_Lyrics_response.js
+
+[MITM]
+hostname = %APPEND% api.spotify.com, spclient.wg.spotify.com
