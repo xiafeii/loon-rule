@@ -673,3 +673,10 @@ DOMAIN-SUFFIX, meta.com
 # Siri ChatGPT extension (Apple relay, 2026-12-23)
 DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,apple-relay.apple.com
+# Private Cloud Compute (Clean Up high quality, 2026-12-23)
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN-SUFFIX,ropes.apple.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,app.apple.com
