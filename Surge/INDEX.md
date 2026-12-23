@@ -36,6 +36,9 @@
 | DNS防泄露 | iKeLee | 启用 | 非正常人类研究中心 | 可莉插件中心（hub.kelee.one），经公开镜像 deanxizian/loon_to_surge 同步 <https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/DNS%E9%98%B2%E6%B3%84%E9%9C%B2.sgmodule> | `Surge/backup/modules/dns-leak-protect.sgmodule` |
 | 美颜相机去广告 | iKeLee | 启用 | 可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md] | 可莉插件中心（hub.kelee.one），经公开镜像 deanxizian/loon_to_surge 同步 <https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule> | `Surge/backup/modules/meiyan-noads.sgmodule` |
 | 中国联通 | — | 禁用 | MaYIHEI | 原作者 Loon 插件克隆于 `Surge/backup/loon-original/`，每周自动转换，脚本随原作者同步 | `Surge/backup/modules/unicom.sgmodule` |
+| 跳过代理列表 | 功能增强 | 禁用 | — | 手机已装原文克隆（无上游源） | `Surge/backup/modules/skip-proxy.sgmodule` |
+|  iRingo: 📍 LocationService.sgmodule |  iRingo | 启用 | VirgilClyne[https://github.com/VirgilClyne] | son.zhiaon.top 原文克隆 | `Surge/backup/modules/iringo-location.sgmodule` |
+| 🍟 Fries: 🌐 General (Apple 分流) | 🍟 Fries | 启用 | VirgilClyne (upstream), adapted | son.zhiaon.top 原文克隆 | `Surge/backup/modules/fries-general.sgmodule` |
 
 脚本备份在 `Surge/backup/scripts/`（模块 script-path 引用的原作者脚本；可莉脚本经公开镜像 Tempoit/loon-kelee-archive 同步）。
 每周日 `sync-surge.py` 随原作者更新，变化时旧版保留为同名 `.prev` 文件（一代）。无原作者源的 6 个模块为手机已装原文存档，不参与自动同步。
