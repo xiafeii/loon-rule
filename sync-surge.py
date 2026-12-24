@@ -16,7 +16,7 @@ FILES = {
  'modules/jd-price-compare.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E4%BA%AC%E4%B8%9C%E6%AF%94%E4%BB%B7.sgmodule',
  'modules/proxy-link-check.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E4%BB%A3%E7%90%86%E9%93%BE%E8%B7%AF%E6%A3%80%E6%B5%8B.sgmodule',
  'modules/kelee-ad-filter.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%8F%AF%E8%8E%89%E5%B9%BF%E5%91%8A%E8%BF%87%E6%BB%A4%E5%99%A8.sgmodule',
- 'modules/bilibili-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
+ 'modules/bilibili-noads.sgmodule': 'https://raw.githubusercontent.com/kokoryh/Sparkle/refs/heads/master/release/surge/module/bilibili.sgmodule',
  'modules/ad-platform-blocker.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E5%B9%BF%E5%91%8A%E5%B9%B3%E5%8F%B0%E6%8B%A6%E6%88%AA%E5%99%A8.sgmodule',
  'modules/stream-unlock-check.sgmodule': 'https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Module/Panel/Stream-All/Moore/Stream-All.sgmodule',
  'modules/taobao-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E6%B7%98%E5%AE%9D%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
@@ -210,6 +210,18 @@ for src_name, (out_name, category) in CATEGORY_COPIES.items():
     if src_name == 'ad-platform-blocker.sgmodule':
         # getui 是奔驰 App 个推推送通道，用户 2026-12-23 要求放行，同步时剔除拦截行
         text = re.sub(r'^DOMAIN-SUFFIX,getui\.(com|net),REJECT.*\n', '', text, flags=re.M)
+    if src_name == 'bilibili-noads.sgmodule':
+        # Sparkle 原版克隆（2026-12-24）：补 PCDN 掐干净规则治刷视频卡第一下，空降助手默认关
+        text = text.replace('空降助手:bilibili.airborne', '空降助手:#')
+        text = text.replace('空降助手: 默认开启，配置为"#"时关闭', '空降助手: 默认关闭（咱们克隆版），填 bilibili.airborne 开启，配置为"#"时关闭')
+        if 'proxy-tf-all-ws.bilivideo.com' not in text:
+            text = text.replace('[Rule]\n', '[Rule]\nDOMAIN,proxy-tf-all-ws.bilivideo.com,REJECT,pre-matching\nDOMAIN-SUFFIX,nexusedgeio.com,REJECT,pre-matching\n', 1)
+        # tracker 协商改 Map Local 空响应，停掉 stun 改写空转
+        text = re.sub(r'^http-response-jq .*pd-proxy.*\n', '', text, flags=re.M)
+        if 'pd-proxy/tracker' not in text:
+            text = text.replace('[Map Local]\n', '[Map Local]\n^https:\\/\\/api\\.bilibili\\.com\\/x\\/pd-proxy\\/tracker\\? header="content-type: application/json" data-type=text data="{\\"code\\":0,\\"message\\":\\"OK\\",\\"ttl\\":1,\\"data\\":{}}"\n', 1)
+        if '#!author=' not in text:
+            text = re.sub(r'^(#!name=.*)$', r'\1\n#!author=kokoryh[https://github.com/kokoryh]\n#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Bilibili.png', text, count=1, flags=re.M)
     # desc 末尾加跟随上游的更新时间：源内容变化才刷新日期
     import hashlib, json as _json, datetime as _dt
     _dates_file = cat_dir / '.upstream-dates.json'
@@ -223,7 +235,7 @@ for src_name, (out_name, category) in CATEGORY_COPIES.items():
     else:
         _date = _rec['date']
     # 描述口径：原作者原文 + 咱们补充说明 + 同步更新时间
-    _notes = {'youtube-enhance.sgmodule': '。去除 YouTube / YouTube Music 广告，支持字幕翻译与底栏按钮精简。'}
+    _notes = {'youtube-enhance.sgmodule': '。去除 YouTube / YouTube Music 广告，支持字幕翻译与底栏按钮精简。', 'bilibili-noads.sgmodule': '。克隆自 kokoryh/Sparkle 原版，优化CDN＋屏蔽P2P，咱们补 PCDN 屏蔽治刷视频卡第一下，空降助手默认关闭。'}
     _m = re.search(r'^#!desc\s*=(.*)$', text, re.M)
     if _m and '更新）' not in _m.group(0):
         _note = _notes.get(src_name, '')
