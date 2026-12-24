@@ -10,6 +10,7 @@ DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
 DOMAIN-SUFFIX,apple-relay.akamaized.net
 DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
+DOMAIN-SUFFIX,cp4.cloudflare.com
 # 写作工具入口 (iCloud 网关, 非同步)
 DOMAIN-SUFFIX,gateway.icloud.com
 DOMAIN-SUFFIX,gateway.icloud.com.cn
