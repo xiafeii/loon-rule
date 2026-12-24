@@ -1,0 +1,122 @@
+{
+ "ali-dns-quic.sgmodule": {
+  "hash": "7b536f5e033640cb56c0b204b7710238646a5244d65a265a8aee496b51b569dc",
+  "date": "2026-12-22"
+ },
+ "boxjs.sgmodule": {
+  "hash": "1fad832ec4fa105e434035df6743af0e2a043cc15a4d4ef87ffa96ed22e4cad3",
+  "date": "2026-12-22"
+ },
+ "dns-leak-protect.sgmodule": {
+  "hash": "94b62991d1ed25c929269f3ff091ce5a7956cdea1f4c80c407ea99e162124831",
+  "date": "2026-12-22"
+ },
+ "google-redirect.sgmodule": {
+  "hash": "359122e4e3e3b292359b97c6e853a0b0bbc659b0b456195f9135f66f9a86de1f",
+  "date": "2026-12-22"
+ },
+ "httpdns-blocker.sgmodule": {
+  "hash": "fcb41e6ee401a11b2c0271c9509d01954ce51c281e978b3968bb64f210adab71",
+  "date": "2026-12-22"
+ },
+ "ipa-toolbox.sgmodule": {
+  "hash": "1dc57a017a1695d819874142d63d4dd44ad6f7b288fd332f2bda29d900c7f902",
+  "date": "2026-12-22"
+ },
+ "script-hub.sgmodule": {
+  "hash": "4ce473bfc56d47404c4189dd4d7d40a576a36f66fc3333335eb7d599b746c9ea",
+  "date": "2026-12-22"
+ },
+ "siri-llm.sgmodule": {
+  "hash": "9f2af5f29b112e5e0d8a883cd6482399671d1e0ea92b94a2f303babb86b47071",
+  "date": "2026-12-22"
+ },
+ "spotify-premium.sgmodule": {
+  "hash": "5be5961fd4efd668b3491ef0cb69b036ab6af52edc3d9c6c8d3a880119e5b41a",
+  "date": "2026-12-22"
+ },
+ "sub-store.sgmodule": {
+  "hash": "6f3c1a3e2eea7a7240deecb40b3112f32d8634e5834e1bc0627379360896584f",
+  "date": "2026-12-22"
+ },
+ "surge-pro.sgmodule": {
+  "hash": "332924d7eb0262a1da601b55cdec4606b10eb431b8163a08327f371e0708626c",
+  "date": "2026-12-22"
+ },
+ "youtube-translate.sgmodule": {
+  "hash": "7baee159301d48ad720615deb8f569c46b4a9cf4337f8fb1d64375326f1e0080",
+  "date": "2026-12-22"
+ },
+ "youtube-enhance.sgmodule": {
+  "hash": "9c7464733c54417da36aff09482d1287cee5ecd531ad856842912704b5b3f64d",
+  "date": "2026-12-22"
+ },
+ "cloudflare-warp.sgmodule": {
+  "hash": "8f9903fed0a2ab45b6e3ce0b97ed046156b4c231744a27209e19b9cf132854b3",
+  "date": "2026-12-22"
+ },
+ "jd-noads.sgmodule": {
+  "hash": "bac1eeab38698565033e3adbb3a7b87417904d7419944f5307a797bf7f905fad",
+  "date": "2026-12-22"
+ },
+ "jd-price-compare.sgmodule": {
+  "hash": "91b8b1f3effac8da24c51da389771f6aecb68b8ac4a9b524ae5618dd66100b53",
+  "date": "2026-12-22"
+ },
+ "proxy-link-check.sgmodule": {
+  "hash": "7faebf3bfe7fd69950f0f58e5cb2f5143311063bf52582d0d403dcf17384706b",
+  "date": "2026-12-22"
+ },
+ "kelee-ad-filter.sgmodule": {
+  "hash": "f00b6d9acc70da31414b71f2d66f6623b10d8e43d9376509336c698462f5dd22",
+  "date": "2026-12-22"
+ },
+ "bilibili-noads.sgmodule": {
+  "hash": "5abbbed3da67848ec41761888af6967ca640f5d0f4e71a1e7f109e2529777d50",
+  "date": "2026-12-22"
+ },
+ "ad-platform-blocker.sgmodule": {
+  "hash": "7622b9ac500b0c2e5d1d08ef65dadca346930ecf364e5ccd029b03cbd2244c25",
+  "date": "2026-12-24"
+ },
+ "stream-unlock-check.sgmodule": {
+  "hash": "f71327147f12b3d6a3d04a835b7fd831b2c0cb687748e25358bea2d0579d1791",
+  "date": "2026-12-22"
+ },
+ "taobao-noads.sgmodule": {
+  "hash": "321cfd9551f989f0e7ebd99a3f2af5fa0cf0619a98e0b1aa70dc70868234d4e9",
+  "date": "2026-12-22"
+ },
+ "didi-noads.sgmodule": {
+  "hash": "3f6f945b609253feb7a5a6aa8e976ba988b12258cd737a1ee24a09f95d183a8b",
+  "date": "2026-12-22"
+ },
+ "network-info.sgmodule": {
+  "hash": "9b0dc617d193eaadba816841d40f01044f91493fc0146be37b3a2a88ccbbbecc",
+  "date": "2026-12-22"
+ },
+ "interface-info.sgmodule": {
+  "hash": "e65dfae93c18efb3b37251346294d1660e59a1863444a6a601a930e9a53cb8e6",
+  "date": "2026-12-22"
+ },
+ "meiyan-noads.sgmodule": {
+  "hash": "983afda2c834c90a30a8a9e7357e7f7247f70f51c663b3603f3fe1c2b17fe46e",
+  "date": "2026-12-22"
+ },
+ "chelaile-noads.sgmodule": {
+  "hash": "1f426d562969103ef411b5162ed975e0dc6535034c3d0543bc477e299f870f33",
+  "date": "2026-12-22"
+ },
+ "gaode-noads.sgmodule": {
+  "hash": "59e9aaf1e12f61e29981adc73b492ee1fb3167a01df9580607d7c1ad2ff71f8d",
+  "date": "2026-12-22"
+ },
+ "iringo-weatherkit.sgmodule": {
+  "hash": "565101d4a8d61b712fd92bf26341003cf2f7c4c2e3366d5dd922135f1860b837",
+  "date": "2026-12-24"
+ },
+ "fries-dns.sgmodule": {
+  "hash": "643d3a54cc42739c9e1cf1e2b134a4487a999b9922c35baca8beb90ef3474e8e",
+  "date": "2026-12-22"
+ }
+}

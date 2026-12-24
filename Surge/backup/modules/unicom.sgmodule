@@ -1,5 +1,5 @@
 #!name=中国联通
-#!desc=每天 9:30 签到领话费红包,顺带做浏览任务、领月签有礼。先划掉后台的中国联通 APP 再重新打开,收到「✅ 中国联通 Cookie 获取成功」即完成;多个号码用 APP 切换账号各抓一次。抓到的 Cookie 也给 Scripting 移动组件查话费流量用。［根据原作者 MaYIHEI 的 Loon 插件转换制作，纯个人自用］（2026-12-23 更新）
+#!desc=每天 9:30 签到领话费红包,顺带做浏览任务、领月签有礼。先划掉后台的中国联通 APP 再重新打开,收到「✅ 中国联通 Cookie 获取成功」即完成;多个号码用 APP 切换账号各抓一次。抓到的 Cookie 也给 Scripting 移动组件查话费流量用。［根据原作者 MaYIHEI 的 Loon 插件转换制作，纯个人自用］（2026-12-24 更新）
 #!category=Luna自制
 #!author=MaYIHEI（Loon 版转换）
 #!icon=https://raw.githubusercontent.com/MaYIHEI/pin/refs/heads/main/app/unicom.png
