@@ -1,0 +1,9 @@
+#!name=规则集 · Telegram
+#!desc=Telegram 分流规则集一键添加［Luna 自制，纯个人自用，2026-12-24］
+#!author=Luna
+#!category=工具
+#!arguments=policy:Telegram
+#!arguments-desc=policy 为该规则集走的策略组，默认 Telegram，安装时可改
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/xiafeii/proxy-rules/main/Surge/Rule/Telegram.list,{{{policy}}},update-interval=86400

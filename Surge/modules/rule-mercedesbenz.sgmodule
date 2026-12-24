@@ -1,0 +1,7 @@
+#!name=规则集 · MercedesBenz
+#!desc=奔驰 App 域名直连规则集一键添加［Luna 自制，纯个人自用，2026-12-24］
+#!author=Luna
+#!category=工具
+
+[Rule]
+RULE-SET,https://raw.githubusercontent.com/xiafeii/proxy-rules/main/Surge/Rule/MercedesBenz.list,DIRECT,update-interval=86400
