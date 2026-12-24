@@ -26,7 +26,7 @@ FILES = {
  'modules/meiyan-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E7%BE%8E%E9%A2%9C%E7%9B%B8%E6%9C%BA%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
  'modules/chelaile-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E8%BD%A6%E6%9D%A5%E4%BA%86%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
  'modules/gaode-noads.sgmodule': 'https://raw.githubusercontent.com/deanxizian/loon_to_surge/main/Surge/%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E5%8E%BB%E5%B9%BF%E5%91%8A.sgmodule',
- 'modules/iringo-weatherkit.sgmodule': 'https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.sgmodule',
+ 'modules/iringo-weatherkit.sgmodule': 'https://github.com/NSRingo/WeatherKit/releases/download/v4.0.0-beta5/iRingo.WeatherKit.sgmodule',
  'modules/fries-dns.sgmodule': 'https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/sgmodule/DNS.sgmodule',
  'modules/cloudflare-warp.sgmodule': 'https://raw.githubusercontent.com/VirgilClyne/Cloudflare/main/modules/Cloudflare.1.1.1.1.sgmodule',
  'scripts/Bilibili/Bilibili_json_kokoryh.js': 'https://raw.githubusercontent.com/Tempoit/loon-kelee-archive/main/resources/Resource/JavaScript/Bilibili/Bilibili_json_kokoryh.js',
@@ -97,6 +97,8 @@ FILES = {
  'rules/Google.list': 'https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Google.list',
  'rules/ASN.China.list': 'https://raw.githubusercontent.com/VirgilClyne/GetSomeFries/main/ruleset/ASN.China.list',
  'rules/Twitter.list': 'https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Twitter/Twitter.list',
+ 'rules/SKK-Reject-DomainSet.conf': 'https://ruleset.skk.moe/List/domainset/reject.conf',
+ 'rules/SKK-Reject.conf': 'https://ruleset.skk.moe/List/non_ip/reject.conf',
 }
 base = pathlib.Path.home() / "workspace/proxy-rules/Surge/backup"
 changed, failed = [], []
@@ -144,7 +146,7 @@ def convert_lpx(src, dst, name):
             continue
         if line.startswith('hostname ='):
             mitm = line.split('=', 1)[1].strip()
-    out = [f"#!name={name}", f"#!desc={meta.get('desc','')}［根据原作者 MaYIHEI 的 Loon 插件转换制作，纯个人自用］", "#!category=Luna自制",
+    out = [f"#!name={name}", f"#!desc={meta.get('desc','')}［根据原作者 MaYIHEI 的 Loon 插件转换制作，纯个人自用］（{__import__('datetime').date.today().isoformat()} 更新）", "#!category=Luna自制",
            f"#!author={meta.get('author','MaYIHEI')}（Loon 版转换）", f"#!icon={meta.get('icon','')}", "",
            "[Script]"] + scripts + ["", "[MITM]", f"hostname = %APPEND% {mitm}", ""]
     new = "\n".join(out)
@@ -205,6 +207,30 @@ for src_name, (out_name, category) in CATEGORY_COPIES.items():
         failed.append(f'分类副本源缺失 {src_name}')
         continue
     text = src.read_text(errors='ignore')
+    if src_name == 'ad-platform-blocker.sgmodule':
+        # getui 是奔驰 App 个推推送通道，用户 2026-12-23 要求放行，同步时剔除拦截行
+        text = re.sub(r'^DOMAIN-SUFFIX,getui\.(com|net),REJECT.*\n', '', text, flags=re.M)
+    # desc 末尾加跟随上游的更新时间：源内容变化才刷新日期
+    import hashlib, json as _json, datetime as _dt
+    _dates_file = cat_dir / '.upstream-dates.json'
+    _dates = _json.loads(_dates_file.read_text()) if _dates_file.exists() else {}
+    _hash = hashlib.sha256(text.encode()).hexdigest()
+    _rec = _dates.get(src_name, {})
+    if _rec.get('hash') != _hash:
+        _date = _dt.date.fromtimestamp(src.stat().st_mtime).isoformat() if not _rec else _dt.date.today().isoformat()
+        _dates[src_name] = {'hash': _hash, 'date': _date}
+        _dates_file.write_text(_json.dumps(_dates, ensure_ascii=False, indent=1))
+    else:
+        _date = _rec['date']
+    # 描述口径：原作者原文 + 咱们补充说明 + 同步更新时间
+    _notes = {'youtube-enhance.sgmodule': '。去除 YouTube / YouTube Music 广告，支持字幕翻译与底栏按钮精简。'}
+    _m = re.search(r'^#!desc\s*=(.*)$', text, re.M)
+    if _m and '更新）' not in _m.group(0):
+        _note = _notes.get(src_name, '')
+        text = re.sub(r'^(#!desc\s*=.*)$', rf'\1{_note}（{_date} 更新）', text, count=1, flags=re.M)
+    _argdesc = {'proxy-link-check.sgmodule': 'Policy 填要检测的策略组名称，默认 PROXY', 'youtube-translate.sgmodule': 'Type: [Official, Translate] 官方字幕/翻译字幕；AutoCC/ShowOnly: [true, false]；Position: [Forward, Reverse] 字幕顺序'}
+    if src_name in _argdesc and '#!arguments-desc' not in text:
+        text = re.sub(r'^(#!arguments=.*)$', rf'\1\n#!arguments-desc={_argdesc[src_name]}', text, count=1, flags=re.M)
     if re.search(r'^#!category\s*=.*$', text, re.M):
         text = re.sub(r'^#!category\s*=.*$', f'#!category={category}', text, count=1, flags=re.M)
     else:
@@ -213,6 +239,17 @@ for src_name, (out_name, category) in CATEGORY_COPIES.items():
     if not dst.exists() or dst.read_text(errors='ignore') != text:
         dst.write_text(text)
         changed.append(f'modules/{out_name}（分类副本）')
+
+# 镜像在用规则集到 Surge/Rule/（克隆版随上游更新；Telegram 用咱们克隆版、AIGC 已被 AI.list 替代，不镜像）
+_rule_dir = base.parent / "Rule"
+_rule_dir.mkdir(exist_ok=True)
+for _f in sorted((base / "rules").glob("*")):
+    if _f.suffix not in (".list", ".conf") or _f.name in ("Telegram.list", "AIGC.list"):
+        continue
+    _dst = _rule_dir / _f.name
+    if not _dst.exists() or _dst.read_bytes() != _f.read_bytes():
+        _dst.write_bytes(_f.read_bytes())
+        changed.append(f"Rule/{_f.name}（克隆镜像）")
 
 print("CHANGED:", " ".join(changed) if changed else "none")
 if failed:
