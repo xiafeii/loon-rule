@@ -1,0 +1,12 @@
+# NAME: 深巷有喵的「PayPal」规则
+# AUTHOR: Rabbit-Spec
+# REPO: https://github.com/Rabbit-Spec/Surge
+# UPDATED: 2026.12.24 07:52:49
+# TOTAL: 5
+
+# ======= Matrix-io ========
+DOMAIN-SUFFIX,paypal-mktg.com
+DOMAIN-SUFFIX,paypal.com
+DOMAIN-SUFFIX,paypal.me
+DOMAIN-SUFFIX,paypalobjects.com
+DOMAIN-KEYWORD,paypal
