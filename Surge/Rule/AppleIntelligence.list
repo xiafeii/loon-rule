@@ -2,15 +2,17 @@
 # 用途: Apple Intelligence / Siri 的 ChatGPT 扩展 / 私有云计算中继分流
 # 说明: 请把本规则集放在 Apple.list 之前。Apple.list 含 DOMAIN-SUFFIX,apple.com,DIRECT
 #       若排在前面，apple-relay.* 会先命中直连规则，导致本规则集失效。
-# updated: 2026-12-23
+# updated: 2026-12-24
 
 # 私有云计算中继 (PCC relay)
 DOMAIN-SUFFIX,apple-relay.apple.com
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.akamaized.net
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
 # Siri 服务
 DOMAIN,guzzoni.apple.com
-DOMAIN-KEYWORD,siri
+DOMAIN-SUFFIX,api-siri-prod.apple.com
 # 模型与设备内容下发
 DOMAIN-SUFFIX,smp-device-content.apple.com
 DOMAIN-SUFFIX,mesu.apple.com
