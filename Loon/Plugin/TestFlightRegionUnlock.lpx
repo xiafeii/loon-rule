@@ -1,0 +1,27 @@
+# ================================================================
+# 克隆自原作者 Loon 版：https://hub.kelee.one/plugins/TestFlightRegionUnlock.lpx
+# 同步时间：2026-12-25；个人自用，版权归原作者所有，请勿二次分发/售卖
+# 对应 Surge 模块：（无 Surge 对应，backup 一并复制）
+# 源文件为 Loon/backup/kelee-plugins/ 已有备份副本复制；2026-12-25 实测 hub 上游仍可下载但内容已更新（脚本/图标 URL 迁至 hub.kelee.one），是否换新版由主任务决定
+# ================================================================
+
+#!name=TestFlight地区解锁
+#!desc=解除TestFlight的区域限制，支持tvOS。
+#!openUrl=https://apps.apple.com/app/id899247664
+#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!tag=功能增强
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/TestFlight.png
+#!date=2026-10-02 13:57:49
+
+[Rule]
+DOMAIN, testflight.apple.com, PROXY
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/testflight\.apple\.com\/v\d\/accounts\/.+?\/install$/i then request.body.replace(/"storefrontId"\x20:\x20"\d{6}-\d{2},\d{2}",/, "\"storefrontId\":\"143441-19,29\",")
+
+[MitM]
+hostname=testflight.apple.com

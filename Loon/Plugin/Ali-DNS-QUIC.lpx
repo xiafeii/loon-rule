@@ -1,0 +1,14 @@
+# ================================================================
+# Surge 模块转换（原作者无 Loon 版）：Surge/modules/ali-dns-quic.sgmodule
+# 转换时间：2026-12-25；个人自用，版权归原作者所有，请勿二次分发/售卖
+# Surge encrypted-dns-server = quic://dns.alidns.com → Loon doq-server（官方文档字段，默认端口784）
+# 注意：未经真机验证；与主配置 [General] 的 doh-server 并存时加密 DNS 并发查询取最快
+# ================================================================
+
+#!name = Ali-DNS over QUIC
+#!desc = 使用阿里DNS-over-QUIC（Surge 版转换，未经真机验证）
+#!category = 工具
+
+[General]
+dns-server = 223.5.5.5,119.29.29.29
+doq-server = quic://dns.alidns.com

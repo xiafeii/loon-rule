@@ -1,0 +1,25 @@
+# ================================================================
+# 克隆自原作者 Loon 版：https://hub.kelee.one/plugins/Google.lpx
+# 同步时间：2026-12-25；个人自用，版权归原作者所有，请勿二次分发/售卖
+# 对应 Surge 模块：google-redirect.sgmodule
+# 源文件为 Loon/backup/kelee-plugins/ 已有备份副本复制；2026-12-25 实测 hub 上游仍可下载但内容已更新（脚本/图标 URL 迁至 hub.kelee.one），是否换新版由主任务决定
+# ================================================================
+
+#!name=Google搜索重定向
+#!desc=将Google搜索重定向至.com域名，如遇频繁跳转请禁用本插件。
+#!openUrl=
+#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!tag=去广告
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Google.png
+#!date=2026-10-02 13:57:49
+
+[Rewrite]
+request if ${url} ~= /^https?:\/\/(www.)?(g|google)\.cn/i then redirect(307, "https://www.google.com")
+request if ${url} ~= /^https?:\/\/(ditu|maps).google\.cn/i then redirect(307, "https://maps.google.com")
+
+[MitM]
+hostname=www.google.cn

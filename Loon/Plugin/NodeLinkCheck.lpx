@@ -1,0 +1,21 @@
+# ================================================================
+# 克隆自原作者 Loon 版：https://hub.kelee.one/plugins/NodeLinkCheck.lpx
+# 同步时间：2026-12-25；个人自用，版权归原作者所有，请勿二次分发/售卖
+# 对应 Surge 模块：proxy-link-check.sgmodule
+# 源文件为 Loon/backup/kelee-plugins/ 已有备份副本复制；2026-12-25 实测 hub 上游仍可下载但内容已更新（脚本/图标 URL 迁至 hub.kelee.one），是否换新版由主任务决定
+# ================================================================
+
+#!name=代理链路检测
+#!desc=查看目标节点的代理走向，在插件列表中点击此插件上的链接查看使用方法。
+#!openUrl=https://github.com/luestr/ProxyResource/blob/main/Resource/Markdown/NodeLinkCheck/README.md
+#!author=I-am-R-E[https://github.com/I-am-R-E]
+#!tag=节点检测
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Stack.png
+#!date=2026-10-02 13:57:49
+
+[Script]
+generic then script("https://kelee.one/Resource/JavaScript/NodeLinkCheck/NodeLinkCheck.js") with tag="代理链路检测", img_url="link.circle.system"

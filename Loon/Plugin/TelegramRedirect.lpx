@@ -1,0 +1,28 @@
+# ================================================================
+# 克隆自原作者 Loon 版：https://hub.kelee.one/plugins/TelegramRedirect.lpx
+# 同步时间：2026-12-25；个人自用，版权归原作者所有，请勿二次分发/售卖
+# 对应 Surge 模块：（无 Surge 对应，backup 一并复制）
+# 源文件为 Loon/backup/kelee-plugins/ 已有备份副本复制；2026-12-25 实测 hub 上游仍可下载但内容已更新（脚本/图标 URL 迁至 hub.kelee.one），是否换新版由主任务决定
+# ================================================================
+
+#!name=Telegram重定向
+#!desc=适用于安装了多个不同Telegram客户端的用户，用于在指定客户端中打开公开或私有群组及频道的Telegram短链。
+#!openUrl=https://apps.apple.com/app/id1127750481
+#!author=可莉🅥[https://github.com/luestr/ProxyResource/blob/main/README.md]
+#!tag=去广告
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!icon=https://raw.githubusercontent.com/luestr/IconResource/main/App_icon/120px/Telegram.png
+#!date=2026-10-02 13:57:49
+
+[Argument]
+app=select, "tg", "sg", "turrit", "ime", "ng", "lingo", tag=客户端, desc=指定跳转的客户端
+
+[Rewrite]
+request if ${url} ~= /^https:\/\/t\.me\/([A-Za-z][A-Za-z0-9_]{3,30}[A-Za-z0-9])\/?$/ as item then redirect(307, "${app}://resolve?domain=${item.1}")
+request if ${url} ~= /^https:\/\/t\.me\/\+([A-Za-z0-9_-]+)\/?$/ as item then redirect(307, "${app}://join?invite=${item.1}")
+
+[MitM]
+hostname=t.me

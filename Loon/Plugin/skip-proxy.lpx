@@ -1,0 +1,27 @@
+# ================================================================
+# 克隆自原作者 Loon 版：https://raw.githubusercontent.com/Tartarus2014/Loon-Script/master/Plugin/skip-proxy.lpx
+# 同步时间：2026-12-25；个人自用，版权归原作者所有，请勿二次分发/售卖
+# 对应 Surge 模块：skip-proxy.sgmodule
+# curl 自原作者仓库下载克隆，与 backup/plugins/skip-proxy.lpx 一致
+# ================================================================
+
+#!name = Skip Proxy And Real-IP Lists
+#!desc = 跳过部分应用的代理检测
+#!author = mieqq
+#!system = iOS, iPadOS, macOS
+#!system_version = 
+#!loon_version = 3.3.2(877)
+#!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png
+#!homepage = https://github.com/Tartarus2014/Loon-Script
+#!homepage = https://github.com/Tartarus2014/Loon-Script/blob/master/Plugin/skip-proxy.md
+
+[General]
+skip-proxy = www.baidu.com,yunbusiness.ccb.com,wxh.wo.cn,gate.lagou.com,www.abchina.com.cn,www.shanbay.com,login-service.mobile-bank.psbc.com,mobile-bank.psbc.com,id6.me
+real-ip = easy-login.10099.com.cn,*-update.xoyocdn.com,id6.me,open.e.189.cn
+
+[Rule]
+DOMAIN, msmp.abchina.com.cn, REJECT
+
+[MitM]
+# 不可MitM也不应该被打断连接的域名
+hostname = -testflight.apple.com

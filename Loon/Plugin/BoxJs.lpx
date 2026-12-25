@@ -1,0 +1,27 @@
+# ================================================================
+# 克隆自原作者 Loon 版：https://hub.kelee.one/plugins/BoxJs.lpx
+# 同步时间：2026-12-25；个人自用，版权归原作者所有，请勿二次分发/售卖
+# 对应 Surge 模块：boxjs.sgmodule
+# curl 自可莉插件中心 hub.kelee.one 下载克隆
+# ================================================================
+
+#!name=BoxJs
+#!desc=JavaScript数据管理器，用于管理脚本储存的数据。使用前请在本插件的详情页面为[PROXY]项分配代理策略。
+#!openUrl=http://boxjs.com
+#!author=chavyleung[https://github.com/chavyleung]
+#!tag=数据管理
+#!system=
+#!system_version=
+#!loon_version=3.5.1(998)
+#!homepage=https://hub.kelee.one
+#!icon=https://hub.kelee.one/icons/other/BoxJS.png
+#!date=2026-10-02 13:57:49
+
+[Rule]
+DOMAIN-SUFFIX, jsdelivr.net, PROXY
+
+[Script]
+request if ${url} ~= /^https?:\/\/(.+\.)?boxjs\.(com|net)/i then script("https://raw.githubusercontent.com/chavyleung/scripts/master/box/chavy.boxjs.js") with tag="BoxJS", timeout=120, requires_body=true
+
+[MitM]
+hostname=boxjs.com, boxjs.net, *.boxjs.com, *.boxjs.net

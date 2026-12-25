@@ -1,5 +1,5 @@
 #!name=AI 分流
-#!desc=可莉 AI 规则集转换的 Surge 模块，OpenAI/Claude/Gemini 等 AI 服务分流。［根据原作者可莉的 Loon 规则转换制作，纯个人自用］（2026-12-22 更新）
+#!desc=可莉 AI 规则集转换的 Surge 模块，OpenAI/Claude/Gemini 等 AI 服务分流。［根据原作者可莉的 Loon 规则转换制作，纯个人自用］
 #!author=可莉（Loon 规则转换）
 #!category=工具
 #!arguments=policy:美国节点
