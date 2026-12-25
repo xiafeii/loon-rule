@@ -29,3 +29,14 @@ DOMAIN-SUFFIX,snssdk.com
 
 # 微软云存储（全球区，实抓 1 个）
 DOMAIN,udmstorageprod.blob.core.windows.net
+
+# 2026-12-25 与 Surge 版同步补齐
+DOMAIN-SUFFIX,getui.net
+DOMAIN-SUFFIX,mercedes-benz-finance.com.cn
+DOMAIN-SUFFIX,miaozhen.com
+DOMAIN-SUFFIX,alicdn.com
+DOMAIN,api.map.baidu.com
+DOMAIN,dlswbr.baidu.com
+DOMAIN-SUFFIX,jpush.cn
+DOMAIN-SUFFIX,autonavi.com
+DOMAIN,cdn.appdynamics.com
