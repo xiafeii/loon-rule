@@ -1,0 +1,30 @@
+# Surge 转换克隆：源 Surge/Rule/Disney.list，原作者 Rabbit-Spec，上游 https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/Disney.list，同步时间 2026-12-25，个人自用备份，版权归原作者
+# 转换说明：原作者无 Loon 原版（或同名 Loon 为异源），将 Surge 规则逐行转为 .lsr；DOMAIN/DOMAIN-SUFFIX/DOMAIN-KEYWORD/IP-CIDR/IP-CIDR6/IP-ASN/GEOIP/USER-AGENT/URL-REGEX 均为 Loon 支持类型，语法保持原样
+# 注：kelee 另有同名 Disney.lsr（blackmatrix7 数据源、内容不同、用户 Loon 未在用），未采用；本文件保留 Rabbit-Spec 内容
+# NAME: 深巷有喵的「Disney+」规则
+# AUTHOR: Rabbit-Spec
+# REPO: https://github.com/Rabbit-Spec/Surge
+# UPDATED: 2026.12.25 07:48:51
+# TOTAL: 20
+
+# ======= Matrix-io ========
+DOMAIN,cdn.registerdisney.go.com
+DOMAIN-SUFFIX,adobedtm.com
+DOMAIN-SUFFIX,bam.nr-data.net
+DOMAIN-SUFFIX,bamgrid.com
+DOMAIN-SUFFIX,braze.com
+DOMAIN-SUFFIX,cdn.optimizely.com
+DOMAIN-SUFFIX,cdn.registerdisney.go.com
+DOMAIN-SUFFIX,cws.conviva.com
+DOMAIN-SUFFIX,d9.flashtalking.com
+DOMAIN-SUFFIX,disney-plus.net
+DOMAIN-SUFFIX,disney-portal.my.onetrust.com
+DOMAIN-SUFFIX,disney.demdex.net
+DOMAIN-SUFFIX,disney.my.sentry.io
+DOMAIN-SUFFIX,disneyplus.bn5x.net
+DOMAIN-SUFFIX,disneyplus.com
+DOMAIN-SUFFIX,disneyplus.com.ssl.sc.omtrdc.net
+DOMAIN-SUFFIX,disneystreaming.com
+DOMAIN-SUFFIX,dssott.com
+DOMAIN-SUFFIX,execute-api.us-east-1.amazonaws.com
+DOMAIN-SUFFIX,js-agent.newrelic.com

@@ -1,0 +1,31 @@
+# Surge 转换克隆：源 Surge/Rule/BiliBili.list，原作者 Rabbit-Spec，上游 https://raw.githubusercontent.com/Rabbit-Spec/Surge/Master/Rules/BiliBili.list，同步时间 2026-12-25，个人自用备份，版权归原作者
+# 转换说明：原作者无 Loon 原版（或同名 Loon 为异源），将 Surge 规则逐行转为 .lsr；DOMAIN/DOMAIN-SUFFIX/DOMAIN-KEYWORD/IP-CIDR/IP-CIDR6/IP-ASN/GEOIP/USER-AGENT/URL-REGEX 均为 Loon 支持类型，语法保持原样
+# 注：kelee 另有同名 BiliBili.lsr（blackmatrix7 数据源、内容不同、用户 Loon 未在用），未采用；本文件保留 Rabbit-Spec 内容
+# NAME: 深巷有喵的「BiliBili」规则
+# AUTHOR: Rabbit-Spec
+# REPO: https://github.com/Rabbit-Spec/Surge
+# UPDATED: 2026.12.25 07:48:51
+# TOTAL: 21
+
+# ======= Matrix-io ========
+DOMAIN,apiintl.biliapi.net
+DOMAIN,upos-hz-mirrorakam.akamaized.net
+DOMAIN-SUFFIX,acg.tv
+DOMAIN-SUFFIX,acgvideo.com
+DOMAIN-SUFFIX,b23.tv
+DOMAIN-SUFFIX,bigfun.cn
+DOMAIN-SUFFIX,bigfunapp.cn
+DOMAIN-SUFFIX,biliapi.com
+DOMAIN-SUFFIX,biliapi.net
+DOMAIN-SUFFIX,bilibili.co
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,bilibili.tv
+DOMAIN-SUFFIX,biligame.com
+DOMAIN-SUFFIX,biligame.net
+DOMAIN-SUFFIX,biliimg.com
+DOMAIN-SUFFIX,biliintl.co
+DOMAIN-SUFFIX,bilivideo.cn
+DOMAIN-SUFFIX,bilivideo.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,im9.com
+DOMAIN-SUFFIX,smtcdns.net

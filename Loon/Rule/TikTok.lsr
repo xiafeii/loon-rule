@@ -1,0 +1,86 @@
+# 克隆自 https://rule.kelee.one/Loon/TikTok.lsr（可莉 iKeLee Loon 原版），同步时间 2026-12-25，个人自用备份，版权归原作者
+# 下载说明：本机直连 rule.kelee.one 被 Cloudflare 403，实际经公开镜像 https://raw.githubusercontent.com/IamNewHands/loon-rules/main/loon/TikTok.lsr 下载，与本地 Loon/backup/kelee-rules/TikTok.lsr 逐字一致
+# 原作者：可莉 iKeLee（kelee 规则数据经 luestr/ShuntRules 合并 blackmatrix7/ios_rule_script 上游，见镜像仓库说明）
+# 注：Surge/Rule/TikTok.list 为 Rabbit-Spec 同名规则、内容与本文件不同；本文件为用户 Loon 已在用的 kelee 版
+# TikTok by 可莉
+# 2026-05-25 02:35:22
+DOMAIN, engagements.appsflyer.com
+DOMAIN, lf16-campaign.ttlstatic.com
+DOMAIN, lf16-csp.oecstatic.com
+DOMAIN, lf16-pkgcdn.pitaya-clientai.com
+DOMAIN, lf16-scmcdn.oecstatic.com
+DOMAIN, lf19-csp.oecstatic.com
+DOMAIN, lf19-pkgcdn.pitaya-clientai.com
+DOMAIN, lf19-scmcdn.oecstatic.com
+DOMAIN, musically-alternate.app.link
+DOMAIN, musically.app.link
+DOMAIN, p1-tt-ipv6.byteimg.com
+DOMAIN, p1-tt.byteimg.com
+DOMAIN, p26-tt.byteimg.com
+DOMAIN, p3-tt-ipv6.byteimg.com
+DOMAIN, p9-tt.byteimg.com
+DOMAIN, roovza-launches.appsflyersdk.com
+DOMAIN-SUFFIX, bytedance.com
+DOMAIN-SUFFIX, bytedance.net
+DOMAIN-SUFFIX, bytedapm.com
+DOMAIN-SUFFIX, bytefcdn-oversea.com
+DOMAIN-SUFFIX, bytefcdn-ttpeu.com
+DOMAIN-SUFFIX, bytegecko-i18n.com
+DOMAIN-SUFFIX, byteglb.com
+DOMAIN-SUFFIX, byteicdn.com
+DOMAIN-SUFFIX, byteigtm.com
+DOMAIN-SUFFIX, byteintl.com
+DOMAIN-SUFFIX, byteintl.net
+DOMAIN-SUFFIX, byteoversea.com
+DOMAIN-SUFFIX, byteoversea.net
+DOMAIN-SUFFIX, bytetcdn.com
+DOMAIN-SUFFIX, capcut.com
+DOMAIN-SUFFIX, ibytedtos.com
+DOMAIN-SUFFIX, ibyteimg.com
+DOMAIN-SUFFIX, ipstatp.com
+DOMAIN-SUFFIX, isnssdk.com
+DOMAIN-SUFFIX, muscdn.com
+DOMAIN-SUFFIX, musemuse.cn
+DOMAIN-SUFFIX, musical.ly
+DOMAIN-SUFFIX, pstatp.com
+DOMAIN-SUFFIX, sgpstatp.com
+DOMAIN-SUFFIX, sgsnssdk.com
+DOMAIN-SUFFIX, tik-tokapi.com
+DOMAIN-SUFFIX, tiktok-usts.net
+DOMAIN-SUFFIX, tiktok.com
+DOMAIN-SUFFIX, tiktok.in
+DOMAIN-SUFFIX, tiktokcdn-eu.com
+DOMAIN-SUFFIX, tiktokcdn-eu.net
+DOMAIN-SUFFIX, tiktokcdn-in.com
+DOMAIN-SUFFIX, tiktokcdn-us.com
+DOMAIN-SUFFIX, tiktokcdn.com
+DOMAIN-SUFFIX, tiktokd.net
+DOMAIN-SUFFIX, tiktokd.org
+DOMAIN-SUFFIX, tiktokglobalshop.com
+DOMAIN-SUFFIX, tiktokglobalshopv.com
+DOMAIN-SUFFIX, tiktokmusic.app
+DOMAIN-SUFFIX, tiktokshop.com
+DOMAIN-SUFFIX, tiktokstaticb.com
+DOMAIN-SUFFIX, tiktokv.com
+DOMAIN-SUFFIX, tiktokv.eu
+DOMAIN-SUFFIX, tiktokv.us
+DOMAIN-SUFFIX, tiktokw.us
+DOMAIN-SUFFIX, tlivecdn.com
+DOMAIN-SUFFIX, tlivepush.com
+DOMAIN-SUFFIX, ttadsmanager.com
+DOMAIN-SUFFIX, ttapis.com
+DOMAIN-SUFFIX, ttdns2.com
+DOMAIN-SUFFIX, ttlivecdn.com
+DOMAIN-SUFFIX, ttoversea.net
+DOMAIN-SUFFIX, ttoverseaus.net
+DOMAIN-SUFFIX, ttwstatic.com
+DOMAIN-SUFFIX, tzvbfs.com
+DOMAIN-KEYWORD, bytedance.map.
+DOMAIN-KEYWORD, musical.ly.
+DOMAIN-KEYWORD, tiktokcdn-
+DOMAIN-KEYWORD, tiktokcdn.com.
+DOMAIN-KEYWORD, tiktokv.com.
+DOMAIN-KEYWORD, ttcdn-tos.
+DOMAIN-KEYWORD, ttlivecdn.com.
+IP-ASN, 11983, no-resolve
+IP-ASN, 138699, no-resolve
