@@ -4,48 +4,48 @@
   "date": "2026-12-22"
  },
  "boxjs.sgmodule": {
-  "hash": "1fad832ec4fa105e434035df6743af0e2a043cc15a4d4ef87ffa96ed22e4cad3",
-  "date": "2026-12-22"
+  "hash": "f5fc4fb75f1c40f5f9a54bb584b40e08f690557a52af2101c1e8ab8faef34df6",
+  "date": "2026-12-26"
  },
  "dns-leak-protect.sgmodule": {
-  "hash": "94b62991d1ed25c929269f3ff091ce5a7956cdea1f4c80c407ea99e162124831",
-  "date": "2026-12-22"
+  "hash": "ba84a2a4a7d9da6276aab126b5746745756181306c82c435f9d47111f13db1f6",
+  "date": "2026-12-26"
  },
  "google-redirect.sgmodule": {
   "hash": "359122e4e3e3b292359b97c6e853a0b0bbc659b0b456195f9135f66f9a86de1f",
   "date": "2026-12-22"
  },
  "httpdns-blocker.sgmodule": {
-  "hash": "fcb41e6ee401a11b2c0271c9509d01954ce51c281e978b3968bb64f210adab71",
-  "date": "2026-12-22"
+  "hash": "69a452ab413352f6fbb03ab6928080cc3750dc70fa86d84d1e718aba0879927a",
+  "date": "2026-12-26"
  },
  "ipa-toolbox.sgmodule": {
-  "hash": "1dc57a017a1695d819874142d63d4dd44ad6f7b288fd332f2bda29d900c7f902",
-  "date": "2026-12-22"
+  "hash": "fd2f76214173a93fd0b847410bf0f4c9b754faf57e0e672e7bfff3c8d8f8a5b3",
+  "date": "2026-12-26"
  },
  "script-hub.sgmodule": {
-  "hash": "4ce473bfc56d47404c4189dd4d7d40a576a36f66fc3333335eb7d599b746c9ea",
-  "date": "2026-12-22"
+  "hash": "fa610965130f5893d7adb379b7c47cbd63f904a94c7d081ee9c953212c73c370",
+  "date": "2026-12-26"
  },
  "siri-llm.sgmodule": {
   "hash": "9f2af5f29b112e5e0d8a883cd6482399671d1e0ea92b94a2f303babb86b47071",
   "date": "2026-12-22"
  },
  "spotify-premium.sgmodule": {
-  "hash": "5be5961fd4efd668b3491ef0cb69b036ab6af52edc3d9c6c8d3a880119e5b41a",
-  "date": "2026-12-22"
+  "hash": "b7b4853965802b460a3a3c1235233fe6e57eed3613e342d4d21b708c0b5fb800",
+  "date": "2026-12-26"
  },
  "sub-store.sgmodule": {
-  "hash": "6f3c1a3e2eea7a7240deecb40b3112f32d8634e5834e1bc0627379360896584f",
-  "date": "2026-12-22"
+  "hash": "1a788edeef7b5963b4e86865519c3cda613331f9ac7cbc7d00b01dce1ff7dc55",
+  "date": "2026-12-26"
  },
  "surge-pro.sgmodule": {
   "hash": "332924d7eb0262a1da601b55cdec4606b10eb431b8163a08327f371e0708626c",
   "date": "2026-12-22"
  },
  "youtube-translate.sgmodule": {
-  "hash": "7baee159301d48ad720615deb8f569c46b4a9cf4337f8fb1d64375326f1e0080",
-  "date": "2026-12-22"
+  "hash": "bf6323084a17142de34d5654d9bf4056afe397a6c5eca13bd3a6dbedf17c0f8a",
+  "date": "2026-12-26"
  },
  "youtube-enhance.sgmodule": {
   "hash": "9c7464733c54417da36aff09482d1287cee5ecd531ad856842912704b5b3f64d",
@@ -56,40 +56,40 @@
   "date": "2026-12-22"
  },
  "jd-noads.sgmodule": {
-  "hash": "bac1eeab38698565033e3adbb3a7b87417904d7419944f5307a797bf7f905fad",
-  "date": "2026-12-22"
+  "hash": "e800fe4c3c387128eb7867e3e22318d0e8f76f7a0b8dd95786c7ccd8ff1cd55b",
+  "date": "2026-12-26"
  },
  "jd-price-compare.sgmodule": {
-  "hash": "91b8b1f3effac8da24c51da389771f6aecb68b8ac4a9b524ae5618dd66100b53",
-  "date": "2026-12-22"
+  "hash": "4e761c3bf569e125533afe5a073b6b72dcb73c4803f52e35b330a88131352dcb",
+  "date": "2026-12-26"
  },
  "proxy-link-check.sgmodule": {
-  "hash": "7faebf3bfe7fd69950f0f58e5cb2f5143311063bf52582d0d403dcf17384706b",
-  "date": "2026-12-22"
+  "hash": "1912da7bdca3c12b267ecfd07c02e6c8b808eddc78a141c4e822f9fee99d8e49",
+  "date": "2026-12-26"
  },
  "kelee-ad-filter.sgmodule": {
-  "hash": "f00b6d9acc70da31414b71f2d66f6623b10d8e43d9376509336c698462f5dd22",
-  "date": "2026-12-22"
+  "hash": "b6f95b74eeb73440859cb20defaf857862b40f7272d6c6ee9de5cfc55c828610",
+  "date": "2026-12-26"
  },
  "bilibili-noads.sgmodule": {
   "hash": "6e4236f973dbd5adbd655e6906a46a3a119ff794a856cf7cc016e8e75bc8a38d",
   "date": "2026-12-25"
  },
  "ad-platform-blocker.sgmodule": {
-  "hash": "7622b9ac500b0c2e5d1d08ef65dadca346930ecf364e5ccd029b03cbd2244c25",
-  "date": "2026-12-24"
+  "hash": "14f03cbd08048c528cf9ff1e63f15aaee66f25365f74f1b161c1863811ee2e62",
+  "date": "2026-12-26"
  },
  "stream-unlock-check.sgmodule": {
   "hash": "f71327147f12b3d6a3d04a835b7fd831b2c0cb687748e25358bea2d0579d1791",
   "date": "2026-12-22"
  },
  "taobao-noads.sgmodule": {
-  "hash": "321cfd9551f989f0e7ebd99a3f2af5fa0cf0619a98e0b1aa70dc70868234d4e9",
-  "date": "2026-12-22"
+  "hash": "27a95240aa2bce5f19076b0be4d3704d3ea602e939101c8cb4f0985f937d9dd9",
+  "date": "2026-12-26"
  },
  "didi-noads.sgmodule": {
-  "hash": "3f6f945b609253feb7a5a6aa8e976ba988b12258cd737a1ee24a09f95d183a8b",
-  "date": "2026-12-22"
+  "hash": "9870a9da159b02896dcf3e20c961555221c86f38769023a7f9a5c6899f0aed19",
+  "date": "2026-12-26"
  },
  "network-info.sgmodule": {
   "hash": "9b0dc617d193eaadba816841d40f01044f91493fc0146be37b3a2a88ccbbbecc",
@@ -100,16 +100,16 @@
   "date": "2026-12-22"
  },
  "meiyan-noads.sgmodule": {
-  "hash": "983afda2c834c90a30a8a9e7357e7f7247f70f51c663b3603f3fe1c2b17fe46e",
-  "date": "2026-12-22"
+  "hash": "14d9f55e27aea1b0bbb6c0b03b5b90e4ec4b98b83974ccf6432ffdb7ad3a2b17",
+  "date": "2026-12-26"
  },
  "chelaile-noads.sgmodule": {
-  "hash": "1f426d562969103ef411b5162ed975e0dc6535034c3d0543bc477e299f870f33",
-  "date": "2026-12-22"
+  "hash": "e69f9797ccfa59d66e1623c851f0c177d95dabc7e78d6f34d50c6a722af1335c",
+  "date": "2026-12-26"
  },
  "gaode-noads.sgmodule": {
-  "hash": "59e9aaf1e12f61e29981adc73b492ee1fb3167a01df9580607d7c1ad2ff71f8d",
-  "date": "2026-12-22"
+  "hash": "a9a7ae828b526e2ecb813a1a08084e15f403b6753d8906b57541b941a4ee2dee",
+  "date": "2026-12-26"
  },
  "iringo-weatherkit.sgmodule": {
   "hash": "565101d4a8d61b712fd92bf26341003cf2f7c4c2e3366d5dd922135f1860b837",

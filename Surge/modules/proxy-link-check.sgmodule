@@ -1,5 +1,5 @@
 #!name=代理链路检测
-#!desc=Checks the proxy chain for a Surge policy using Sub-Store node data. Configure Policy when installing; default: PROXY.（2026-12-22 更新）
+#!desc=Checks the proxy chain for a Surge policy using Sub-Store node data. Configure Policy when installing; default: PROXY.（2026-12-26 更新）
 #!author=I-am-R-E[https://github.com/I-am-R-E]
 #!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Stack.png
 #!category=工具
@@ -12,4 +12,4 @@
 #!arguments-desc=Policy 填要检测的策略组名称，默认 PROXY
 
 [Script]
-代理链路检测 = type=generic, script-path=https://kelee.one/Resource/JavaScript/NodeLinkCheck/NodeLinkCheck.js, timeout=300, argument="policy={{{Policy}}}"
+代理链路检测 = type=generic, script-path=https://hub.kelee.one/js/NodeLinkCheck/NodeLinkCheck.js, timeout=300, argument="policy={{{Policy}}}"
